@@ -1,5 +1,5 @@
 import { useState, useEffect, useCallback } from 'react';
-import { ChevronLeft, ChevronRight, Quote } from 'lucide-react';
+import { ChevronLeft, ChevronRight } from 'lucide-react';
 import { testimonialMetrics, testimonialsData } from '../data/testimonialsData';
 import './TestimonialsSection.css';
 
@@ -61,83 +61,78 @@ export default function TestimonialsSection() {
           onFocus={() => setIsPaused(true)}
           onBlur={() => setIsPaused(false)}
         >
-          <div className="testimonial-carousel-grid">
-            <div className="testimonial-portrait-frame">
-              <img
-                key={activeItem.id}
-                src={activeItem.image}
-                alt={activeItem.name}
-                className="testimonial-portrait-img"
-                loading="lazy"
-                width="360"
-                height="420"
-              />
-            </div>
-
-            <div className="testimonial-content-col">
-              <div className="testimonial-quote-top">
-                <div className="testimonial-quote-meta">
-                  <span className="testimonial-quote-icon" aria-hidden="true">
-                    <Quote size={20} />
-                  </span>
-                  {activeItem.serviceTag && (
-                    <span className="testimonial-service-tag">{activeItem.serviceTag}</span>
-                  )}
-                </div>
-
-                <blockquote key={activeItem.id} className="testimonial-quote-text">
-                  &ldquo;{activeItem.review}&rdquo;
-                </blockquote>
-              </div>
-
-              <div className="testimonial-footer-bar">
-                <div className="testimonial-author-info">
-                  <h3 className="testimonial-client-name">{activeItem.name}</h3>
-                  <p className="testimonial-client-designation">
-                    {activeItem.role}
-                    {activeItem.brand ? ` · ${activeItem.brand}` : ''}
-                  </p>
-                </div>
-
-                {total > 1 && (
-                  <div className="testimonial-controls">
-                    <div className="testimonial-dots" role="tablist" aria-label="Select testimonial">
-                      {testimonialsData.map((item, idx) => (
-                        <button
-                          key={item.id}
-                          type="button"
-                          role="tab"
-                          aria-selected={idx === activeIndex}
-                          aria-label={`View testimonial from ${item.name}`}
-                          className={`testimonial-dot ${
-                            idx === activeIndex ? 'testimonial-dot--active' : ''
-                          }`}
-                          onClick={() => setActiveIndex(idx)}
-                        />
-                      ))}
-                    </div>
-
-                    <div className="testimonial-arrows">
-                      <button
-                        type="button"
-                        className="testimonial-arrow-btn"
-                        onClick={handlePrev}
-                        aria-label="Previous testimonial"
-                      >
-                        <ChevronLeft size={18} />
-                      </button>
-                      <button
-                        type="button"
-                        className="testimonial-arrow-btn"
-                        onClick={handleNext}
-                        aria-label="Next testimonial"
-                      >
-                        <ChevronRight size={18} />
-                      </button>
-                    </div>
+          <div className="testimonial-content-col">
+            <div className="testimonial-quote-top">
+              <div className="testimonial-brand-row">
+                {activeItem.logo && (
+                  <div className="testimonial-brand-logo-wrap">
+                    <img
+                      key={activeItem.id}
+                      src={activeItem.logo}
+                      alt={`${activeItem.brand} logo`}
+                      className="testimonial-brand-logo"
+                      loading="lazy"
+                    />
                   </div>
                 )}
+
+                {activeItem.serviceTag && (
+                  <span className="testimonial-service-tag">{activeItem.serviceTag}</span>
+                )}
               </div>
+
+              <blockquote key={activeItem.id} className="testimonial-quote-text">
+                &ldquo;{activeItem.review}&rdquo;
+              </blockquote>
+            </div>
+
+            <div className="testimonial-footer-bar">
+              <div className="testimonial-author-info">
+                <h3 className="testimonial-client-name">{activeItem.name}</h3>
+                <p className="testimonial-client-designation">
+                  {activeItem.role}
+                  {activeItem.brand ? ` · ${activeItem.brand}` : ''}
+                </p>
+              </div>
+
+              {total > 1 && (
+                <div className="testimonial-controls">
+                  <div className="testimonial-dots" role="tablist" aria-label="Select testimonial">
+                    {testimonialsData.map((item, idx) => (
+                      <button
+                        key={item.id}
+                        type="button"
+                        role="tab"
+                        aria-selected={idx === activeIndex}
+                        aria-label={`View testimonial from ${item.name}`}
+                        className={`testimonial-dot ${
+                          idx === activeIndex ? 'testimonial-dot--active' : ''
+                        }`}
+                        onClick={() => setActiveIndex(idx)}
+                      />
+                    ))}
+                  </div>
+
+                  <div className="testimonial-arrows">
+                    <button
+                      type="button"
+                      className="testimonial-arrow-btn"
+                      onClick={handlePrev}
+                      aria-label="Previous testimonial"
+                    >
+                      <ChevronLeft size={18} />
+                    </button>
+                    <button
+                      type="button"
+                      className="testimonial-arrow-btn"
+                      onClick={handleNext}
+                      aria-label="Next testimonial"
+                    >
+                      <ChevronRight size={18} />
+                    </button>
+                  </div>
+                </div>
+              )}
             </div>
           </div>
         </div>
