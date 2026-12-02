@@ -186,11 +186,6 @@ export default function BannerSlider() {
         {/* Foreground Hero Content */}
         <div className="container hero-content-wrap">
           <div className="hero-copy-col">
-            <div className="hero-banner-badge">
-              <span className="hero-badge-dot" aria-hidden="true" />
-              <span>{currentBanner.title}</span>
-            </div>
-
             <h1 className="hero-heading">{currentBanner.heading}</h1>
 
             <p className="hero-description">{currentBanner.description}</p>
@@ -218,50 +213,44 @@ export default function BannerSlider() {
                 </button>
               )}
             </div>
-
-            {banners.length > 1 && (
-              <div className="hero-controls-row">
-                <div className="hero-arrow-group">
-                  <button
-                    type="button"
-                    className="hero-nav-arrow"
-                    onClick={handlePrev}
-                    aria-label="Previous highlight"
-                  >
-                    <ChevronLeft size={18} />
-                  </button>
-                  <button
-                    type="button"
-                    className="hero-nav-arrow"
-                    onClick={handleNext}
-                    aria-label="Next highlight"
-                  >
-                    <ChevronRight size={18} />
-                  </button>
-                </div>
-
-                <div className="hero-dots" role="tablist" aria-label="Select banner slide">
-                  {banners.map((item, idx) => (
-                    <button
-                      key={item._id || item.id || idx}
-                      type="button"
-                      role="tab"
-                      aria-selected={idx === activeIndex}
-                      aria-label={`Show highlight ${idx + 1}: ${item.title}`}
-                      className={`hero-dot ${idx === activeIndex ? 'hero-dot--active' : ''}`}
-                      onClick={() => setActiveIndex(idx)}
-                    />
-                  ))}
-                </div>
-
-                <span className="hero-slide-counter">
-                  {String(activeIndex + 1).padStart(2, '0')} /{' '}
-                  {String(banners.length).padStart(2, '0')}
-                </span>
-              </div>
-            )}
           </div>
         </div>
+
+        {/* Left & Right Carousel Arrows + Bottom Dots */}
+        {banners.length > 1 && (
+          <>
+            <button
+              type="button"
+              className="hero-nav-arrow hero-nav-arrow--prev"
+              onClick={handlePrev}
+              aria-label="Previous highlight"
+            >
+              <ChevronLeft size={20} />
+            </button>
+            <button
+              type="button"
+              className="hero-nav-arrow hero-nav-arrow--next"
+              onClick={handleNext}
+              aria-label="Next highlight"
+            >
+              <ChevronRight size={20} />
+            </button>
+
+            <div className="hero-dots" role="tablist" aria-label="Select banner slide">
+              {banners.map((item, idx) => (
+                <button
+                  key={item._id || item.id || idx}
+                  type="button"
+                  role="tab"
+                  aria-selected={idx === activeIndex}
+                  aria-label={`Show highlight ${idx + 1}: ${item.title}`}
+                  className={`hero-dot ${idx === activeIndex ? 'hero-dot--active' : ''}`}
+                  onClick={() => setActiveIndex(idx)}
+                />
+              ))}
+            </div>
+          </>
+        )}
       </section>
 
       <BannerEnquiryModal

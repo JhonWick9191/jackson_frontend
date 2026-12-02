@@ -41,7 +41,7 @@
 
 .testimonials-heading {
   font-family: var(--font-heading);
-  font-size: clamp(1.95rem, 3.3vw, 2.85rem);
+  font-size: clamp(1.95rem, 2.89vw, 2.85rem);
   font-weight: 800;
   line-height: 1.1;
   letter-spacing: -0.025em;
@@ -115,7 +115,7 @@
 .testimonial-quote-text {
   margin: 0;
   font-family: var(--font-heading);
-  font-size: clamp(1.15rem, 1.85vw, 1.5rem);
+  font-size: clamp(1.15rem, 1.62vw, 1.5rem);
   font-weight: 600;
   line-height: 1.5;
   letter-spacing: -0.015em;
@@ -227,7 +227,7 @@
 
 .testimonial-stat-value {
   font-family: var(--font-heading);
-  font-size: clamp(1.65rem, 2.3vw, 2.15rem);
+  font-size: clamp(1.65rem, 2.01vw, 2.15rem);
   font-weight: 800;
   line-height: 1.1;
   letter-spacing: -0.025em;

@@ -123,7 +123,7 @@ a.footer-contact-item:hover {
   display: inline-block;
   width: 100%;
   font-family: var(--font-heading);
-  font-size: clamp(1.25rem, 6.1vw, 7.2rem);
+  font-size: clamp(1.25rem, 5.34vw, 7.2rem);
   font-weight: 900;
   line-height: 0.92;
   letter-spacing: -0.045em;
@@ -177,7 +177,7 @@ a.footer-contact-item:hover {
   }
 
   .footer-wordmark-link {
-    font-size: clamp(1.15rem, 6vw, 2.8rem);
+    font-size: clamp(1.15rem, 5.25vw, 2.8rem);
   }
 
   .footer-bottom-row {

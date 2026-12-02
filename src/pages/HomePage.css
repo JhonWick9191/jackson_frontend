@@ -65,7 +65,7 @@
 
 .home-final-cta-heading {
   font-family: var(--font-heading);
-  font-size: clamp(1.95rem, 3.6vw, 3rem);
+  font-size: clamp(1.95rem, 3.15vw, 3rem);
   font-weight: 800;
   line-height: 1.1;
   letter-spacing: -0.025em;
@@ -74,7 +74,7 @@
 }
 
 .home-final-cta-desc {
-  font-size: clamp(0.98rem, 1.25vw, 1.08rem);
+  font-size: clamp(0.98rem, 1.09vw, 1.08rem);
   line-height: 1.65;
   color: #C4C7CC;
   max-width: 54ch;

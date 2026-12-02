@@ -52,7 +52,7 @@
 
 .about-hero-title {
   font-family: var(--font-heading);
-  font-size: clamp(2rem, 4vw, 3.25rem);
+  font-size: clamp(2rem, 3.5vw, 3.25rem);
   font-weight: 800;
   line-height: 1.1;
   letter-spacing: -0.02em;
@@ -63,7 +63,7 @@
 }
 
 .about-hero-lead {
-  font-size: clamp(1rem, 1.4vw, 1.15rem);
+  font-size: clamp(1rem, 1.22vw, 1.15rem);
   line-height: 1.65;
   color: #C4C7CC;
   max-width: 840px;
@@ -112,7 +112,7 @@
 
 .about-kpi-number {
   font-family: var(--font-heading);
-  font-size: clamp(2rem, 3.2vw, 2.75rem);
+  font-size: clamp(2rem, 2.8vw, 2.75rem);
   font-weight: 800;
   line-height: 1;
   color: #FFFFFF;
@@ -179,7 +179,7 @@
 
 .about-section-heading {
   font-family: var(--font-heading);
-  font-size: clamp(1.85rem, 3vw, 2.65rem);
+  font-size: clamp(1.85rem, 2.625vw, 2.65rem);
   font-weight: 800;
   line-height: 1.12;
   letter-spacing: -0.02em;
@@ -722,7 +722,7 @@
 
 .about-cta-title {
   font-family: var(--font-heading);
-  font-size: clamp(1.75rem, 2.8vw, 2.35rem);
+  font-size: clamp(1.75rem, 2.45vw, 2.35rem);
   font-weight: 800;
   line-height: 1.15;
   letter-spacing: -0.02em;

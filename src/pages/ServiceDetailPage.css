@@ -77,7 +77,7 @@
 
 .service-detail-heading {
   font-family: var(--font-heading);
-  font-size: clamp(2rem, 3.4vw, 2.85rem);
+  font-size: clamp(2rem, 2.98vw, 2.85rem);
   font-weight: 800;
   line-height: 1.1;
   letter-spacing: -0.02em;
@@ -88,7 +88,7 @@
 }
 
 .service-detail-lead-desc {
-  font-size: clamp(0.96rem, 1.25vw, 1.05rem);
+  font-size: clamp(0.96rem, 1.09vw, 1.05rem);
   line-height: 1.7;
   color: #E2E4E8;
   margin-bottom: 1.75rem;
@@ -297,7 +297,7 @@
 
 .service-section-title {
   font-family: var(--font-heading);
-  font-size: clamp(1.85rem, 2.8vw, 2.45rem);
+  font-size: clamp(1.85rem, 2.45vw, 2.45rem);
   font-weight: 800;
   line-height: 1.15;
   letter-spacing: -0.02em;
@@ -307,7 +307,7 @@
 }
 
 .service-section-subtitle {
-  font-size: clamp(0.95rem, 1.2vw, 1.05rem);
+  font-size: clamp(0.95rem, 1.05vw, 1.05rem);
   line-height: 1.6;
   color: #C4C7CC;
   max-width: 680px;
@@ -656,7 +656,7 @@
 
 .service-features-heading {
   font-family: var(--font-heading);
-  font-size: clamp(1.65rem, 2.5vw, 2.25rem);
+  font-size: clamp(1.65rem, 2.19vw, 2.25rem);
   font-weight: 800;
   line-height: 1.15;
   letter-spacing: -0.02em;
@@ -729,7 +729,7 @@
 
 .service-cta-title {
   font-family: var(--font-heading);
-  font-size: clamp(1.7rem, 2.8vw, 2.3rem);
+  font-size: clamp(1.7rem, 2.45vw, 2.3rem);
   font-weight: 800;
   line-height: 1.15;
   letter-spacing: -0.02em;

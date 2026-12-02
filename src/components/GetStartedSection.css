@@ -99,7 +99,7 @@
 .get-started-heading {
   position: relative;
   z-index: 2;
-  font-size: clamp(1.75rem, 2.8vw, 2.35rem);
+  font-size: clamp(1.75rem, 2.45vw, 2.35rem);
   font-weight: 800;
   line-height: 1.08;
   letter-spacing: -0.02em;

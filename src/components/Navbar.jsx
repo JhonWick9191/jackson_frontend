@@ -1,8 +1,8 @@
 import { useState, useEffect, useRef } from 'react';
 import { NavLink, Link, useLocation } from 'react-router-dom';
-import { Menu, X, ChevronDown } from 'lucide-react';
-import { COMPANY_INFO } from '../data/siteContent';
+import { Menu, X, ChevronDown, Phone, Mail } from 'lucide-react';
 import { servicesData } from '../data/servicesData';
+import { COMPANY_INFO } from '../data/siteContent';
 import './Navbar.css';
 
 const NAV_LINKS = [
@@ -18,7 +18,8 @@ export default function Navbar() {
   const [dropdownOpen, setDropdownOpen] = useState(false);
   const [mobileDropdownOpen, setMobileDropdownOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
-  const dropdownRef = useRef(null);
+  const dropdownTriggerRef = useRef(null);
+  const dropdownMenuRef = useRef(null);
   const closeTimerRef = useRef(null);
   const location = useLocation();
   const isHomePage = location.pathname === '/';
@@ -48,10 +49,15 @@ export default function Navbar() {
     };
   }, []);
 
-  // Handle outside click for desktop dropdown
+  // Handle outside click for desktop mega-menu
   useEffect(() => {
     const handleOutsideClick = (e) => {
-      if (dropdownRef.current && !dropdownRef.current.contains(e.target)) {
+      const clickedTrigger =
+        dropdownTriggerRef.current && dropdownTriggerRef.current.contains(e.target);
+      const clickedMenu =
+        dropdownMenuRef.current && dropdownMenuRef.current.contains(e.target);
+
+      if (!clickedTrigger && !clickedMenu) {
         if (closeTimerRef.current) {
           clearTimeout(closeTimerRef.current);
         }
@@ -71,14 +77,14 @@ export default function Navbar() {
     setDropdownOpen(true);
   };
 
-  // Mouse leave handler (graceful delay prevents accidental closure during diagonal moves)
+  // Mouse leave handler (graceful delay prevents accidental closure when moving cursor into mega-menu)
   const handleDropdownLeave = () => {
     if (closeTimerRef.current) {
       clearTimeout(closeTimerRef.current);
     }
     closeTimerRef.current = setTimeout(() => {
       setDropdownOpen(false);
-    }, 240);
+    }, 180);
   };
 
   const isServicesActive = location.pathname.startsWith('/services');
@@ -89,7 +95,22 @@ export default function Navbar() {
         scrolled ? 'site-header--scrolled' : ''
       }`}
     >
-      <div className="navbar-inner">
+      {/* Top Short Contact Bar */}
+      <div className="navbar-topbar" aria-label="Quick contact details">
+        <div className="navbar-topbar-inner">
+          <a href={`mailto:${COMPANY_INFO.email}`} className="navbar-topbar-link">
+            <Mail size={13} strokeWidth={2} aria-hidden="true" />
+            <span>{COMPANY_INFO.email}</span>
+          </a>
+          <a href={`tel:${COMPANY_INFO.phoneHref}`} className="navbar-topbar-link">
+            <Phone size={13} strokeWidth={2} aria-hidden="true" />
+            <span>{COMPANY_INFO.phoneDisplay}</span>
+          </a>
+        </div>
+      </div>
+
+      <div className="navbar-main-bar">
+        <div className="navbar-inner">
         <Link to="/" className="navbar-logo-link" aria-label="Jackson Advertising Home">
           <img
             src="https://pub-60262726c6594670a8cb8e295fb9b6a4.r2.dev/logo/jackson-logo.png"
@@ -109,7 +130,7 @@ export default function Navbar() {
                   <li
                     key={item.label}
                     className="navbar-item navbar-dropdown-wrapper"
-                    ref={dropdownRef}
+                    ref={dropdownTriggerRef}
                     onMouseEnter={handleDropdownEnter}
                     onMouseLeave={handleDropdownLeave}
                   >
@@ -132,47 +153,6 @@ export default function Navbar() {
                         aria-hidden="true"
                       />
                     </button>
-
-                    {/* Desktop Dropdown Menu with Hover Safety Bridge */}
-                    <div
-                      className={`navbar-dropdown-menu ${
-                        dropdownOpen ? 'navbar-dropdown-menu--open' : ''
-                      }`}
-                      role="menu"
-                      aria-label="Our Services"
-                      onMouseEnter={handleDropdownEnter}
-                      onMouseLeave={handleDropdownLeave}
-                    >
-                      <div className="navbar-dropdown-header">
-                        <span className="navbar-dropdown-header-dot" aria-hidden="true" />
-                        <span className="navbar-dropdown-header-title">Our Services</span>
-                      </div>
-                      <ul className="navbar-dropdown-list">
-                        {servicesData.map((svc, idx) => (
-                          <li key={svc.id} role="none">
-                            <NavLink
-                              to={`/services/${svc.slug}`}
-                              className={({ isActive }) =>
-                                `navbar-dropdown-link ${
-                                  isActive ? 'navbar-dropdown-link--active' : ''
-                                }`
-                              }
-                              role="menuitem"
-                              onClick={() => {
-                                if (closeTimerRef.current) clearTimeout(closeTimerRef.current);
-                                setDropdownOpen(false);
-                              }}
-                            >
-                              <span className="navbar-dropdown-num">{`0${idx + 1}`}</span>
-                              <div className="navbar-dropdown-text">
-                                <span className="navbar-dropdown-item-title">{svc.title}</span>
-                                <span className="navbar-dropdown-item-tag">{svc.tagline}</span>
-                              </div>
-                            </NavLink>
-                          </li>
-                        ))}
-                      </ul>
-                    </div>
                   </li>
                 );
               }
@@ -209,6 +189,55 @@ export default function Navbar() {
             {menuOpen ? <X size={24} /> : <Menu size={24} />}
           </button>
         </div>
+        </div>
+      </div>
+
+      {/* Desktop Full-Width Mega Menu Dropdown */}
+      <div
+        ref={dropdownMenuRef}
+        className={`navbar-mega-menu ${dropdownOpen ? 'navbar-mega-menu--open' : ''}`}
+        role="menu"
+        aria-label="Our Services"
+        onMouseEnter={handleDropdownEnter}
+        onMouseLeave={handleDropdownLeave}
+      >
+        <div className="navbar-mega-inner">
+          <div className="navbar-mega-gutter" aria-hidden="true" />
+          <div className="navbar-mega-content">
+            <div className="navbar-mega-header">
+              <span className="navbar-mega-header-title">Our Services</span>
+            </div>
+
+            <ul className="navbar-mega-grid">
+              {servicesData.map((svc) => (
+                <li key={svc.id} className="navbar-mega-cell" role="none">
+                  <NavLink
+                    to={`/services/${svc.slug}`}
+                    className={({ isActive }) =>
+                      `navbar-mega-link ${isActive ? 'navbar-mega-link--active' : ''}`
+                    }
+                    role="menuitem"
+                    onClick={() => {
+                      if (closeTimerRef.current) clearTimeout(closeTimerRef.current);
+                      setDropdownOpen(false);
+                    }}
+                  >
+                    <div className="navbar-mega-thumb">
+                      <img
+                        src={svc.mainImage}
+                        alt={svc.title}
+                        width="56"
+                        height="56"
+                        loading="lazy"
+                      />
+                    </div>
+                    <span className="navbar-mega-title">{svc.title}</span>
+                  </NavLink>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </div>
       </div>
 
       {/* Mobile & Tablet Drawer */}
@@ -241,7 +270,7 @@ export default function Navbar() {
                     {mobileDropdownOpen && (
                       <ul className="navbar-mobile-sublist">
                         <li className="navbar-mobile-subheading">Our Services</li>
-                        {servicesData.map((svc, idx) => (
+                        {servicesData.map((svc) => (
                           <li key={svc.id}>
                             <NavLink
                               to={`/services/${svc.slug}`}
@@ -255,7 +284,15 @@ export default function Navbar() {
                                 setMobileDropdownOpen(false);
                               }}
                             >
-                              <span className="navbar-mobile-subnum">{`0${idx + 1}`}</span>
+                              <span className="navbar-mobile-subthumb">
+                                <img
+                                  src={svc.mainImage}
+                                  alt=""
+                                  width="36"
+                                  height="36"
+                                  loading="lazy"
+                                />
+                              </span>
                               <span>{svc.title}</span>
                             </NavLink>
                           </li>

@@ -1,0 +1,199 @@
+.our-work-page {
+  background-color: #1E1D1A;
+  min-height: 70vh;
+}
+
+.our-work-container {
+  max-width: 1240px;
+}
+
+.our-work-hero {
+  border-bottom: 1px solid #2C3038;
+}
+
+.our-work-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.34rem 0.9rem;
+  border-radius: var(--radius-pill);
+  background-color: #252420;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #E6E8EC;
+  margin-bottom: 1rem;
+}
+
+.our-work-pill-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background-color: #F4A28C;
+}
+
+.our-work-gallery-section {
+  background-color: #1E1D1A;
+  padding: clamp(3rem, 5vw, 4.5rem) 0 clamp(4rem, 6vw, 5.5rem);
+}
+
+.our-work-gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.35rem;
+}
+
+.our-work-gallery-card {
+  display: block;
+  width: 100%;
+  padding: 0.55rem;
+  background-color: #252420;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 14px;
+  cursor: pointer;
+  transition: border-color 220ms ease, transform 240ms ease, box-shadow 240ms ease,
+    background-color 220ms ease;
+}
+
+.our-work-gallery-card:hover,
+.our-work-gallery-card:focus-visible {
+  border-color: #E07846;
+  background-color: #292823;
+  transform: translateY(-3px);
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.36);
+  outline: none;
+}
+
+.our-work-image-frame {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  border-radius: 10px;
+  overflow: hidden;
+  background-color: #1A1916;
+}
+
+.our-work-image-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+  transition: transform 400ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.our-work-gallery-card:hover .our-work-image-frame img {
+  transform: scale(1.04);
+}
+
+/* Lightbox Modal */
+.our-work-lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 1200;
+  background-color: rgba(14, 13, 11, 0.92);
+  backdrop-filter: blur(8px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+}
+
+.our-work-lightbox-stage {
+  position: relative;
+  max-width: min(1040px, 86vw);
+  max-height: 86vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.85rem;
+}
+
+.our-work-lightbox-stage img {
+  max-width: 100%;
+  max-height: calc(86vh - 2.5rem);
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.65);
+}
+
+.our-work-lightbox-counter {
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: #C4C7CC;
+  letter-spacing: 0.05em;
+  font-variant-numeric: tabular-nums;
+}
+
+.our-work-lightbox-close,
+.our-work-lightbox-nav {
+  position: fixed;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  background-color: rgba(37, 36, 32, 0.88);
+  color: #FFFFFF;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: border-color var(--transition-fast), color var(--transition-fast),
+    background-color var(--transition-fast);
+}
+
+.our-work-lightbox-close {
+  top: 1.25rem;
+  right: 1.25rem;
+}
+
+.our-work-lightbox-nav {
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.our-work-lightbox-nav--prev {
+  left: 1.25rem;
+}
+
+.our-work-lightbox-nav--next {
+  right: 1.25rem;
+}
+
+.our-work-lightbox-close:hover,
+.our-work-lightbox-nav:hover {
+  border-color: #F4A28C;
+  color: #F4A28C;
+  background-color: #2E2D28;
+}
+
+@media (max-width: 1024px) {
+  .our-work-gallery-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.15rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .our-work-gallery-grid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .our-work-lightbox-nav {
+    width: 38px;
+    height: 38px;
+  }
+
+  .our-work-lightbox-nav--prev {
+    left: 0.65rem;
+  }
+
+  .our-work-lightbox-nav--next {
+    right: 0.65rem;
+  }
+}

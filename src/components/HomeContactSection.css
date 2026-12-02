@@ -48,7 +48,7 @@
 
 .home-contact-heading {
   font-family: var(--font-heading);
-  font-size: clamp(2rem, 3.2vw, 2.75rem);
+  font-size: clamp(2rem, 2.8vw, 2.75rem);
   font-weight: 800;
   line-height: 1.04;
   letter-spacing: -0.025em;

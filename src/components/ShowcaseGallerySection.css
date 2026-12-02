@@ -1,0 +1,374 @@
+.showcase-gallery-track {
+  position: relative;
+  width: 100%;
+  height: 420vh;
+  background-color: #EFECE7;
+}
+
+.showcase-sticky-viewport {
+  position: sticky;
+  top: 0;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+  background-color: #EFECE7;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  perspective: 1200px;
+}
+
+/* Subtle Tinted Bezels matching Reference */
+.showcase-bezel--emerald {
+  background: linear-gradient(145deg, #0D8A6B 0%, #055E4B 100%);
+}
+
+.showcase-bezel--amber {
+  background: linear-gradient(145deg, #E2BE96 0%, #B88F68 100%);
+}
+
+.showcase-bezel--slate {
+  background: linear-gradient(145deg, #9BB0B0 0%, #6A7F80 100%);
+}
+
+.showcase-bezel--rose {
+  background: linear-gradient(145deg, #B5887E 0%, #7F635F 100%);
+}
+
+.showcase-bezel--steel {
+  background: linear-gradient(145deg, #D2D5D3 0%, #999D9D 100%);
+}
+
+.showcase-bezel--dark-slate {
+  background: linear-gradient(145deg, #626E6A 0%, #3E4644 100%);
+}
+
+/* ==========================================================================
+   ORBITAL CURVED-PERSPECTIVE CARDS (AROUND CENTER)
+   ========================================================================== */
+.showcase-orbital-layer {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 2;
+  opacity: var(--orbit-opacity, 1);
+  will-change: opacity;
+}
+
+.showcase-orbital-card {
+  position: absolute;
+  padding: 12px;
+  border-radius: 6px;
+  box-shadow: 0 22px 48px rgba(23, 25, 29, 0.16);
+  overflow: hidden;
+  will-change: transform;
+}
+
+.showcase-card-screen {
+  width: 100%;
+  height: 100%;
+  background-color: #1E1D1A;
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.showcase-card-screen img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+/* Exact Radial Positions Matching Screenshot */
+.showcase-orbital-card--top {
+  top: -8%;
+  left: 50%;
+  width: 18vw;
+  min-width: 210px;
+  aspect-ratio: 16 / 10;
+  transform: translate3d(-50%, calc(var(--orbit-spread, 0) * -28vh), 0)
+    rotateX(10deg);
+}
+
+.showcase-orbital-card--tl {
+  top: 5%;
+  left: 19%;
+  width: 22vw;
+  min-width: 240px;
+  aspect-ratio: 16 / 10;
+  transform: translate3d(
+      calc(var(--orbit-spread, 0) * -26vw),
+      calc(var(--orbit-spread, 0) * -24vh),
+      0
+    )
+    perspective(900px) rotateY(15deg) rotateX(-7deg);
+}
+
+.showcase-orbital-card--tr {
+  top: 4%;
+  right: 17%;
+  width: 22vw;
+  min-width: 240px;
+  aspect-ratio: 16 / 10;
+  transform: translate3d(
+      calc(var(--orbit-spread, 0) * 26vw),
+      calc(var(--orbit-spread, 0) * -24vh),
+      0
+    )
+    perspective(900px) rotateY(-15deg) rotateX(-7deg);
+}
+
+.showcase-orbital-card--ml {
+  top: 34%;
+  left: -5%;
+  width: 24vw;
+  min-width: 250px;
+  aspect-ratio: 16 / 10;
+  filter: blur(2.2px);
+  transform: translate3d(calc(var(--orbit-spread, 0) * -32vw), 0, 0)
+    perspective(900px) rotateY(22deg);
+}
+
+.showcase-orbital-card--mr {
+  top: 34%;
+  right: -5%;
+  width: 24vw;
+  min-width: 250px;
+  aspect-ratio: 16 / 10;
+  filter: blur(2.2px);
+  transform: translate3d(calc(var(--orbit-spread, 0) * 32vw), 0, 0)
+    perspective(900px) rotateY(-22deg);
+}
+
+.showcase-orbital-card--bl {
+  bottom: 4%;
+  left: 19%;
+  width: 22vw;
+  min-width: 240px;
+  aspect-ratio: 16 / 10;
+  transform: translate3d(
+      calc(var(--orbit-spread, 0) * -26vw),
+      calc(var(--orbit-spread, 0) * 24vh),
+      0
+    )
+    perspective(900px) rotateY(15deg) rotateX(7deg);
+}
+
+.showcase-orbital-card--br {
+  bottom: 4%;
+  right: 17%;
+  width: 22vw;
+  min-width: 240px;
+  aspect-ratio: 16 / 10;
+  transform: translate3d(
+      calc(var(--orbit-spread, 0) * 26vw),
+      calc(var(--orbit-spread, 0) * 24vh),
+      0
+    )
+    perspective(900px) rotateY(-15deg) rotateX(7deg);
+}
+
+.showcase-orbital-card--bottom {
+  bottom: -10%;
+  left: 50%;
+  width: 18vw;
+  min-width: 210px;
+  aspect-ratio: 16 / 10;
+  transform: translate3d(-50%, calc(var(--orbit-spread, 0) * 28vh), 0)
+    rotateX(-10deg);
+}
+
+/* ==========================================================================
+   CENTER SEQUENTIAL FULLSCREEN ZOOM STAGE
+   ========================================================================== */
+.showcase-center-stage {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  z-index: 10;
+  pointer-events: none;
+}
+
+.showcase-focal-card {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  margin: 0;
+  width: min(94vw, 1380px);
+  height: min(86vh, 840px);
+  box-shadow: 0 28px 70px rgba(23, 25, 29, 0.24);
+  overflow: hidden;
+  will-change: transform, opacity;
+  transform-origin: center center;
+}
+
+.showcase-focal-media {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background-color: #1E1D1A;
+}
+
+.showcase-focal-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+/* Subtle Bottom Caption Indicator */
+.showcase-progress-pill {
+  position: absolute;
+  bottom: 1.5rem;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 30;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.45rem 1.05rem;
+  border-radius: 999px;
+  background-color: rgba(30, 29, 26, 0.86);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  color: #FFFFFF;
+  font-size: 0.82rem;
+  pointer-events: none;
+  transition: opacity 240ms ease;
+}
+
+.showcase-progress-title {
+  font-weight: 500;
+  color: #E6E8EC;
+  white-space: nowrap;
+}
+
+/* Reduced Motion Fallback */
+.showcase-static-section {
+  background-color: #EFECE7;
+  padding: 4.5rem 0;
+}
+
+.showcase-static-grid {
+  max-width: 1200px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.showcase-static-card {
+  margin: 0;
+  border-radius: 14px;
+  overflow: hidden;
+  aspect-ratio: 16 / 10;
+  background-color: #1E1D1A;
+  border: 1px solid rgba(23, 25, 29, 0.12);
+}
+
+.showcase-static-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* ==========================================================================
+   RESPONSIVE BREAKPOINTS
+   ========================================================================== */
+@media (max-width: 1024px) {
+  .showcase-gallery-track {
+    height: 360vh;
+  }
+
+  .showcase-orbital-card--ml,
+  .showcase-orbital-card--mr {
+    display: none;
+  }
+
+  .showcase-orbital-card--tl {
+    left: 6%;
+    width: 30vw;
+  }
+
+  .showcase-orbital-card--tr {
+    right: 6%;
+    width: 30vw;
+  }
+
+  .showcase-orbital-card--bl {
+    left: 6%;
+    width: 30vw;
+  }
+
+  .showcase-orbital-card--br {
+    right: 6%;
+    width: 30vw;
+  }
+
+  .showcase-focal-card {
+    width: 94vw;
+    height: min(76vh, 640px);
+  }
+}
+
+@media (max-width: 640px) {
+  .showcase-gallery-track {
+    height: 280vh;
+  }
+
+  .showcase-orbital-card--top,
+  .showcase-orbital-card--bottom {
+    display: none;
+  }
+
+  .showcase-orbital-card--tl,
+  .showcase-orbital-card--tr,
+  .showcase-orbital-card--bl,
+  .showcase-orbital-card--br {
+    width: 42vw;
+    min-width: 140px;
+    padding: 6px;
+  }
+
+  .showcase-orbital-card--tl {
+    top: 10%;
+    left: 4%;
+  }
+
+  .showcase-orbital-card--tr {
+    top: 10%;
+    right: 4%;
+  }
+
+  .showcase-orbital-card--bl {
+    bottom: 12%;
+    left: 4%;
+  }
+
+  .showcase-orbital-card--br {
+    bottom: 12%;
+    right: 4%;
+  }
+
+  .showcase-focal-card {
+    width: 94vw;
+    height: min(62vh, 460px);
+  }
+
+  .showcase-progress-pill {
+    max-width: 90vw;
+    font-size: 0.76rem;
+    padding: 0.4rem 0.85rem;
+  }
+
+  .showcase-progress-title {
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .showcase-static-grid {
+    grid-template-columns: 1fr;
+  }
+}
