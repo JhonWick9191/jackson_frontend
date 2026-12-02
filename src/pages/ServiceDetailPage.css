@@ -3,7 +3,7 @@
    ========================================================================== */
 
 .service-detail-page {
-  background-color: #17191D; /* Main Background: Deep Charcoal */
+  background-color: #1E1D1A; /* Main Background: Deep Charcoal */
   color: #C4C7CC;            /* Secondary Text: Light Grey */
   min-height: 100vh;
   overflow-x: hidden;
@@ -20,7 +20,7 @@
   padding: 5.5rem 0 6rem;
   border-bottom: 1px solid #3A3D44;
   overflow: hidden;
-  background-color: #17191D;
+  background-color: #1E1D1A;
 }
 
 .service-detail-hero-overlay {
@@ -110,20 +110,21 @@
   display: inline-flex;
   align-items: center;
   gap: 0.5rem;
-  background-color: #F56A32;
-  border: 1px solid #F56A32;
-  color: #FFFFFF;
-  box-shadow: 0 4px 14px rgba(245, 106, 50, 0.35);
+  background-color: #F4A28C;
+  border: 1px solid #F4A28C;
+  color: #17191D;
+  box-shadow: 0 4px 14px rgba(244, 162, 140, 0.32);
   cursor: pointer;
   transition: all var(--transition-fast);
   text-decoration: none;
 }
 
 .service-cta-primary-btn:hover {
-  background-color: #E0561F;
-  border-color: #E0561F;
+  background-color: #E98D76;
+  border-color: #E98D76;
+  color: #17191D;
   transform: translateY(-2px);
-  box-shadow: 0 6px 18px rgba(245, 106, 50, 0.45);
+  box-shadow: 0 6px 18px rgba(244, 162, 140, 0.4);
 }
 
 .service-cta-whatsapp-btn {
@@ -317,10 +318,22 @@
    4B. TYPES OF SERVICES & WORK CATEGORIES SECTION (Reference Content)
    ========================================================================== */
 .service-detail-categories-section {
-  background-color: #22252B; /* Secondary Background: Charcoal Grey */
+  background-color: #EFECE7;
   border-top: 1px solid #3A3D44;
   border-bottom: 1px solid #3A3D44;
   padding: 5.5rem 0;
+}
+
+.service-detail-categories-section .service-subheading-eyebrow {
+  color: #B94418;
+}
+
+.service-detail-categories-section .service-section-title {
+  color: #17191D;
+}
+
+.service-detail-categories-section .service-section-subtitle {
+  color: #3D424D;
 }
 
 .service-categories-grid {
@@ -402,7 +415,7 @@
    5. DEDICATED WORK / PROJECTS SECTION (Requirement 4)
    ========================================================================== */
 .service-detail-projects-section {
-  background-color: #17191D; /* Main Background: Deep Charcoal */
+  background-color: #1E1D1A; /* Main Background: Deep Charcoal */
   border-top: 1px solid #3A3D44;
   border-bottom: 1px solid #3A3D44;
   padding: 5.5rem 0;
@@ -436,7 +449,7 @@
   width: 100%;
   aspect-ratio: 16 / 10;
   overflow: hidden;
-  background-color: #17191D;
+  background-color: #1E1D1A;
 }
 
 .service-project-img {
@@ -512,7 +525,7 @@
    6. DEDICATED IMAGE GALLERY SECTION (Requirement 5)
    ========================================================================== */
 .service-detail-gallery-section {
-  background-color: #17191D; /* Main Background: Deep Charcoal */
+  background-color: #1E1D1A; /* Main Background: Deep Charcoal */
   padding: 5.5rem 0;
 }
 
@@ -604,10 +617,23 @@
    7. TURNKEY CAPABILITIES OVERVIEW BAND
    ========================================================================== */
 .service-detail-overview-band {
-  background-color: #22252B; /* Secondary Background: Charcoal Grey */
+  background-color: #EFECE7;
   border-top: 1px solid #3A3D44;
   border-bottom: 1px solid #3A3D44;
   padding: 5.5rem 0;
+}
+
+.service-detail-overview-band .service-subheading-eyebrow {
+  color: #B94418;
+}
+
+.service-detail-overview-band .service-features-heading {
+  color: #17191D;
+}
+
+.service-detail-overview-band .service-features-desc,
+.service-detail-overview-band .service-feature-checklist li {
+  color: #3D424D;
 }
 
 .service-detail-features-grid {
@@ -730,10 +756,10 @@
   font-size: 0.88rem;
   font-weight: 700;
   border-radius: var(--radius-pill);
-  background-color: #F56A32;
-  color: #FFFFFF;
-  border: 1px solid #F56A32;
-  box-shadow: 0 4px 14px rgba(245, 106, 50, 0.35);
+  background-color: #F4A28C;
+  color: #17191D;
+  border: 1px solid #F4A28C;
+  box-shadow: 0 4px 14px rgba(244, 162, 140, 0.32);
   cursor: pointer;
   transition: all var(--transition-fast);
   text-decoration: none;
@@ -743,10 +769,11 @@
 }
 
 .service-bottom-cta-main:hover {
-  background-color: #E0561F;
-  border-color: #E0561F;
+  background-color: #E98D76;
+  border-color: #E98D76;
+  color: #17191D;
   transform: translateY(-2px);
-  box-shadow: 0 6px 18px rgba(245, 106, 50, 0.45);
+  box-shadow: 0 6px 18px rgba(244, 162, 140, 0.4);
 }
 
 .service-bottom-cta-call {

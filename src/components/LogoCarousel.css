@@ -1,11 +1,12 @@
 .logo-carousel-section {
-  background-color: #17191D;
-  padding: 2.25rem 0 2.5rem;
+  background-color: #EFECE7;
+  border-top: 1px solid rgba(23, 25, 29, 0.08);
+  border-bottom: 1px solid rgba(23, 25, 29, 0.12);
+  padding: 2.75rem 0;
 }
 
-/* Matches the centered ~55% screenshot span rather than the 90% page container */
 .logo-carousel-shell {
-  width: min(760px, 56%);
+  width: min(1140px, 90%);
   margin-left: auto;
   margin-right: auto;
   text-align: center;
@@ -14,9 +15,9 @@
 .logo-carousel-caption {
   font-size: 0.84rem;
   font-weight: 500;
-  color: #C4C7CC;
-  letter-spacing: 0.01em;
-  margin-bottom: 1.35rem;
+  color: #4A4F5A;
+  letter-spacing: 0.02em;
+  margin-bottom: 1.6rem;
 }
 
 .logo-marquee-viewport {
@@ -47,7 +48,9 @@
   will-change: transform;
 }
 
-.logo-marquee-viewport:hover .logo-marquee-track {
+.logo-marquee-viewport:hover .logo-marquee-track,
+.logo-marquee-item:hover ~ *,
+.logo-marquee-track:has(.logo-marquee-item:hover) {
   animation-play-state: paused;
 }
 
@@ -55,8 +58,8 @@
   display: flex;
   align-items: center;
   flex-shrink: 0;
-  gap: 2.75rem;
-  padding-right: 2.75rem;
+  gap: 3.25rem;
+  padding-right: 3.25rem;
 }
 
 .logo-marquee-item {
@@ -64,20 +67,28 @@
   align-items: center;
   justify-content: center;
   flex-shrink: 0;
-  height: 36px;
+  height: 76px;
+}
+
+.logo-marquee-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  text-decoration: none;
 }
 
 .logo-marquee-img {
-  height: 32px;
+  height: 68px;
   width: auto;
-  max-width: 150px;
+  max-width: 210px;
   object-fit: contain;
-  filter: brightness(0) invert(1);
-  opacity: 0.75;
+  opacity: 0.94;
   transition: opacity var(--transition-fast), transform var(--transition-fast);
 }
 
-.logo-marquee-item:hover .logo-marquee-img {
+.logo-marquee-item:hover .logo-marquee-img,
+.logo-marquee-link:focus-visible .logo-marquee-img {
   opacity: 1;
   transform: scale(1.04);
 }
@@ -107,12 +118,17 @@
   }
 
   .logo-marquee-group {
-    gap: 2rem;
-    padding-right: 2rem;
+    gap: 2.25rem;
+    padding-right: 2.25rem;
+  }
+
+  .logo-marquee-item {
+    height: 58px;
   }
 
   .logo-marquee-img {
-    height: 28px;
+    height: 52px;
+    max-width: 165px;
   }
 }
 

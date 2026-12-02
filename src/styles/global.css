@@ -118,32 +118,33 @@ p {
 }
 
 .btn-primary {
-  background-color: var(--color-accent);
-  border-color: var(--color-accent);
-  color: #FFFFFF;
+  background-color: #F4A28C;
+  border-color: #F4A28C;
+  color: #17191D;
   font-weight: 700;
 }
 
 .btn-primary:hover:not(:disabled) {
-  background-color: var(--color-accent-hover);
-  border-color: var(--color-accent-hover);
-  color: #FFFFFF;
+  background-color: #E98D76;
+  border-color: #E98D76;
+  color: #17191D;
   transform: translateY(-1px);
-  box-shadow: 0 6px 18px rgba(245, 106, 50, 0.35);
+  box-shadow: 0 6px 18px rgba(244, 162, 140, 0.32);
 }
 
 .btn-accent {
-  background-color: var(--color-accent);
-  border-color: var(--color-accent);
-  color: #FFFFFF;
+  background-color: #F4A28C;
+  border-color: #F4A28C;
+  color: #17191D;
   font-weight: 700;
 }
 
 .btn-accent:hover:not(:disabled) {
-  background-color: var(--color-accent-hover);
-  border-color: var(--color-accent-hover);
+  background-color: #E98D76;
+  border-color: #E98D76;
+  color: #17191D;
   transform: translateY(-1px);
-  box-shadow: 0 6px 18px rgba(245, 106, 50, 0.35);
+  box-shadow: 0 6px 18px rgba(244, 162, 140, 0.32);
 }
 
 .btn-outline {
@@ -212,7 +213,7 @@ p {
 }
 
 .page-hero-band {
-  background-color: #17191D;
+  background-color: #1E1D1A;
   color: #FFFFFF;
   padding: 4rem 0 3.5rem;
   border-bottom: 2px solid var(--color-border);

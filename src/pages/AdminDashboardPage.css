@@ -10,7 +10,7 @@
 
 .admin-dashboard-page {
   min-height: calc(100vh - 160px);
-  background-color: #17191D;
+  background-color: #1E1D1A;
   padding-bottom: 4rem;
 }
 
@@ -74,9 +74,9 @@
 }
 
 .module-switch-btn--active {
-  background-color: #F56A32 !important;
-  border-color: #F56A32 !important;
-  color: #FFFFFF !important;
+  background-color: #F4A28C !important;
+  border-color: #F4A28C !important;
+  color: #17191D !important;
 }
 
 .admin-table-wrap {

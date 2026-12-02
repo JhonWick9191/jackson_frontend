@@ -89,10 +89,10 @@ export default function Navbar() {
         scrolled ? 'site-header--scrolled' : ''
       }`}
     >
-      <div className="container navbar-inner">
+      <div className="navbar-inner">
         <Link to="/" className="navbar-logo-link" aria-label="Jackson Advertising Home">
           <img
-            src={COMPANY_INFO.logoUrl}
+            src="https://pub-60262726c6594670a8cb8e295fb9b6a4.r2.dev/logo/jackson-logo.png"
             alt="Jackson Advertising Company Logo"
             className="navbar-logo-img"
             width="168"

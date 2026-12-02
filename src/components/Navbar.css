@@ -3,7 +3,7 @@
   top: 0;
   z-index: 900;
   width: 100%;
-  padding: 0.72rem 0;
+  padding: 0;
   background-color: transparent;
   border-bottom: 1px solid transparent;
   transition: background-color var(--transition-fast), box-shadow var(--transition-fast);
@@ -27,28 +27,30 @@
 }
 
 .navbar-inner {
-  width: min(940px, 92%);
-  max-width: min(940px, 92%);
-  margin-left: auto;
-  margin-right: auto;
-  padding: 0.38rem 0.65rem 0.38rem 0.5rem;
-  min-height: 54px;
-  display: flex;
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
+  padding: 0.55rem clamp(1.25rem, 3vw, 2.5rem);
+  min-height: 64px;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
   align-items: center;
-  justify-content: space-between;
   gap: 1.25rem;
-  background-color: #22252B; /* Secondary Background: Charcoal Grey */
-  border-radius: var(--radius-pill);
-  border: 1px solid #3A3D44; /* Borders */
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+  background-color: rgba(23, 25, 29, 0.88);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-radius: 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.32);
   position: relative;
 }
 
 .navbar-logo-link {
   display: inline-flex;
   align-items: center;
+  justify-self: start;
   flex-shrink: 0;
-  padding: 0.24rem 0.85rem;
+  padding: 0.24rem 0;
   border-radius: var(--radius-pill);
 }
 
@@ -61,14 +63,14 @@
 .navbar-nav-desktop {
   display: flex;
   align-items: center;
-  justify-content: flex-end;
-  flex: 1;
+  justify-content: center;
+  justify-self: center;
 }
 
 .navbar-links-list {
   display: flex;
   align-items: center;
-  gap: 1.35rem;
+  gap: clamp(0.9rem, 1.8vw, 1.5rem);
   list-style: none;
   margin: 0;
   padding: 0;
@@ -262,6 +264,7 @@
 .navbar-actions {
   display: flex;
   align-items: center;
+  justify-self: end;
   gap: 0.55rem;
   flex-shrink: 0;
 }
@@ -271,9 +274,9 @@
   font-size: 0.83rem;
   font-weight: 700;
   border-radius: var(--radius-pill);
-  background-color: #F56A32; /* Electric Orange */
-  border: 1px solid #F56A32;
-  color: #FFFFFF;
+  background-color: #F4A28C;
+  border: 1px solid #F4A28C;
+  color: #17191D;
   white-space: nowrap;
   transition: background-color 220ms ease, border-color 220ms ease, color 220ms ease,
     transform 220ms ease, box-shadow 220ms ease;
@@ -281,11 +284,11 @@
 }
 
 .navbar-cta-btn:hover:not(:disabled) {
-  background-color: #E0561F;
-  border-color: #E0561F;
-  color: #FFFFFF;
+  background-color: #E98D76;
+  border-color: #E98D76;
+  color: #17191D;
   transform: translateY(-1px);
-  box-shadow: 0 4px 14px rgba(245, 106, 50, 0.4);
+  box-shadow: 0 4px 14px rgba(244, 162, 140, 0.35);
 }
 
 .navbar-hamburger {
@@ -418,9 +421,9 @@
   font-size: 0.86rem;
   font-weight: 700;
   border-radius: var(--radius-pill);
-  background-color: #F56A32;
-  border: 1px solid #F56A32;
-  color: #FFFFFF;
+  background-color: #F4A28C;
+  border: 1px solid #F4A28C;
+  color: #17191D;
   text-align: center;
   transition: background-color 220ms ease, border-color 220ms ease, color 220ms ease;
   display: block;
@@ -428,15 +431,22 @@
 }
 
 .navbar-mobile-cta:hover:not(:disabled) {
-  background-color: #E0561F;
-  border-color: #E0561F;
-  color: #FFFFFF;
+  background-color: #E98D76;
+  border-color: #E98D76;
+  color: #17191D;
 }
 
 /* ==========================================================================
    RESPONSIVE BREAKPOINTS
    ========================================================================== */
 @media (max-width: 960px) {
+  .navbar-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.45rem 1rem;
+  }
+
   .navbar-nav-desktop,
   .navbar-cta-btn {
     display: none;
@@ -448,17 +458,19 @@
 
   .navbar-mobile-drawer {
     display: block;
+    width: calc(100% - 1.5rem);
+    margin: 0.5rem auto 0;
   }
 }
 
 @media (max-width: 480px) {
   .site-header {
-    padding: 0.55rem 0;
+    padding: 0;
   }
 
   .navbar-inner {
-    min-height: 48px;
-    padding: 0.32rem 0.5rem 0.32rem 0.4rem;
+    min-height: 50px;
+    padding: 0.38rem 0.85rem;
   }
 
   .navbar-logo-img {

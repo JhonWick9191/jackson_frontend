@@ -1,73 +1,65 @@
-import logo1 from '../assets/testimonials/logo-1.png';
-import logo2 from '../assets/testimonials/logo-2.png';
-import logo3 from '../assets/testimonials/logo-3.png';
-import logo4 from '../assets/testimonials/logo-4.png';
-import logo5 from '../assets/testimonials/logo-5.png';
-import logo6 from '../assets/testimonials/logo-6.png';
 import marcusImg from '../assets/testimonials/marcus.png';
 import priyaImg from '../assets/testimonials/priya.png';
 
 /**
- * Testimonials and performance metric data matching the reference design.
+ * Client testimonials and impact metrics for Jackson Advertising.
  */
 export const testimonialsData = [
   {
     id: 1,
     name: 'Marcus Tan',
-    role: 'VP of Growth Brand:',
-    brand: 'FitPulse',
-    designation: 'VP of Growth Brand: FitPulse',
+    role: 'Director of Facilities & Brand Experience',
+    brand: 'Apex Horizon Group',
+    designation: 'Director of Facilities & Brand Experience · Apex Horizon Group',
     review:
-      "Thrilled to have Contina as our content partner. It's not just about posting more it's about compounding the kind of trust that turns a follower into a customer.",
+      'Jackson Advertising delivered our 60-foot rooftop architectural signage and campus wayfinding network ahead of schedule. Their structural rigging and night-time illumination transformed our headquarters.',
     image: marcusImg,
-    logo: logo3,
-    logoAlt: 'LOGOIPSUM logo'
+    serviceTag: 'Signage Solutions'
   },
   {
     id: 2,
     name: 'Priya Nathan',
     role: 'Chief Marketing Officer',
-    brand: 'Brand: Hearth & Grain',
-    designation: 'Chief Marketing Officer Brand: Hearth & Grain',
+    brand: 'Hearth & Grain Retail',
+    designation: 'Chief Marketing Officer · Hearth & Grain Retail',
     review:
-      'Our team finally cracked the code on treating social like a product, not a chore. Contina gave us a repeatable system — and the confidence to post without second-guessing every caption.',
+      'From fine-pitch indoor LED video walls to multi-city store branding and reception emblems, Jackson Advertising executed every detail with remarkable consistency and zero downtime.',
     image: priyaImg,
-    logo: logo4,
-    logoAlt: 'logoipsum logo'
+    serviceTag: 'LED Screens & Branding'
+  },
+  {
+    id: 3,
+    name: 'Rohan Malhotra',
+    role: 'Head of Trade Exhibitions',
+    brand: 'MedTech Alliance India',
+    designation: 'Head of Trade Exhibitions · MedTech Alliance India',
+    review:
+      'Our 180 sqm custom exhibition pavilion and interactive touchscreen kiosks were handed over 24 hours before show opening—spotlessly finished and driving constant visitor engagement.',
+    image:
+      'https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=600&q=80',
+    serviceTag: 'Exhibition Stalls & Kiosks'
   }
 ];
 
 export const testimonialMetrics = [
   {
-    id: 'stat-hours',
-    value: '12,000+',
-    description: 'Hours of content planning saved annually',
-    tone: 'peach',
-    logo: logo1,
-    logoAlt: 'LGPSIVI logo'
+    id: 'stat-signage',
+    value: '500+',
+    description: 'Turnkey signage & display installations completed across India'
   },
   {
-    id: 'stat-impressions',
-    value: '9.2M',
-    description: 'Impressions driven by a single UGC hook in its first week',
-    tone: 'pink',
-    logo: logo2,
-    logoAlt: 'LGPSM logo'
+    id: 'stat-led',
+    value: '4K HDR',
+    description: 'Fine-pitch indoor & IP65 outdoor LED walls with NovaStar control'
   },
   {
-    id: 'stat-automation',
-    value: '70%',
-    description: 'of UGC sourcing now automated with Contina',
-    tone: 'lavender',
-    logo: logo5,
-    logoAlt: 'Logoipsum logo'
+    id: 'stat-handover',
+    value: '24 hrs',
+    description: 'Pre-event exhibition stall & AV rigging handover guarantee'
   },
   {
-    id: 'stat-hooks',
-    value: '1,200',
-    description: 'scroll-stopping hooks scripted by Contina in 24 hours',
-    tone: 'lime',
-    logo: logo6,
-    logoAlt: 'LOGOIPSUM logo'
+    id: 'stat-retention',
+    value: '98%',
+    description: 'Repeat enterprise clients across retail, corporate & expos'
   }
 ];

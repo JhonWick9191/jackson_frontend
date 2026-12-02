@@ -13,8 +13,8 @@
   --color-accent-soft: rgba(245, 106, 50, 0.16);
 
   /* Surfaces & Backgrounds */
-  --color-bg-page: #17191D;         /* Main Background: Deep Charcoal */
-  --color-bg-secondary: #22252B;    /* Secondary Background: Charcoal Grey */
+  --color-bg-page: #1E1D1A;         /* Main Background: Deep Charcoal */
+  --color-bg-secondary: #EFECE7;    /* Secondary Background: Warm Light */
   --color-bg-alternate: #30343B;    /* Alternate Section Background: Slate Grey */
   --color-bg-card: #272A30;         /* Card Background */
   --color-bg-surface: #272A30;      /* Component surface / cards */

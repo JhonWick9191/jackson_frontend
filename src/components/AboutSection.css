@@ -1,7 +1,11 @@
 .about-section {
-  background-color: #22252B; /* Secondary Background: Charcoal Grey */
+  background-color: #EFECE7;
   border-bottom: 1px solid #3A3D44;
   padding: 5rem 0;
+}
+
+.about-section h2 {
+  color: #17191D;
 }
 
 .about-grid {
@@ -13,12 +17,12 @@
 
 .about-lead {
   font-size: 1.06rem;
-  color: #FFFFFF;
+  color: #17191D;
   margin-bottom: 0.9rem;
 }
 
 .about-body {
-  color: #C4C7CC;
+  color: #3D424D;
   margin-bottom: 1.75rem;
 }
 

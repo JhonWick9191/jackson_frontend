@@ -1,145 +1,108 @@
-import { useState, useEffect } from 'react';
-import { Link, useLocation } from 'react-router-dom';
-import { ArrowRight, CheckCircle2 } from 'lucide-react';
+import { Link } from 'react-router-dom';
+import { ArrowRight, ArrowUpRight, CheckCircle2 } from 'lucide-react';
 import { SERVICES_LIST } from '../data/siteContent';
 import './ServicesSection.css';
 
 export default function ServicesSection({ preview = false }) {
-  const [selectedId, setSelectedId] = useState(SERVICES_LIST[0].id);
-  const location = useLocation();
-
-  // Synchronize selection if user navigated via hash
-  useEffect(() => {
-    if (location.hash) {
-      const slug = location.hash.replace('#', '');
-      const match = SERVICES_LIST.find((s) => s.slug === slug || s.id === slug);
-      if (match) {
-        setSelectedId(match.id);
-      }
-    }
-  }, [location.hash]);
-
-  const handleSelect = (id) => {
-    setSelectedId(id);
-  };
-
   return (
-    <section className="section-padding services-section" id="services" aria-labelledby="services-heading">
-      <div className="container">
+    <section
+      className="section-padding services-section"
+      id="services"
+      aria-labelledby="services-heading"
+    >
+      <div className="container services-container">
         <div className="services-header-centered">
           <div className="services-pill">
             <span className="services-pill-dot" aria-hidden="true" />
             <span>Our Services</span>
           </div>
           <h2 id="services-heading" className="services-main-heading">
-            PREMIUM SIGNAGE, LED SCREENS &amp; BRANDING SOLUTIONS
+            Turnkey Signage, LED Displays &amp; Brand Environments
           </h2>
           <p className="services-main-subtitle">
-            From architectural signage and fine-pitch LED video walls to interactive digital kiosks,
-            exhibition stalls, environmental branding, and promotional corporate gifts.
+            End-to-end engineering, fabrication, and installation across six core advertising
+            disciplines built for commercial clarity and lasting impact.
           </p>
         </div>
 
-        <div className="services-showcase-list" role="tablist" aria-label="Services List">
+        <div className="services-alternating-list">
           {SERVICES_LIST.map((service, index) => {
-            const isSelected = service.id === selectedId;
-            const secondaryImage =
-              service.secondaryImageUrl ||
-              SERVICES_LIST[(index + 1) % SERVICES_LIST.length].imageUrl;
+            const isReversed = index % 2 === 1;
 
             return (
-              <div
+              <article
                 key={service.id}
                 id={service.slug}
-                role="tab"
-                tabIndex={0}
-                aria-selected={isSelected}
-                className={`service-showcase-card ${
-                  isSelected ? 'service-showcase-card--selected' : ''
+                className={`service-feature-row ${
+                  isReversed ? 'service-feature-row--reverse' : ''
                 }`}
-                onClick={() => handleSelect(service.id)}
-                onKeyDown={(e) => {
-                  if (e.key === 'Enter' || e.key === ' ') {
-                    e.preventDefault();
-                    handleSelect(service.id);
-                  }
-                }}
               >
-                {/* Left Floating Image Frame */}
-                <div
-                  className="service-showcase-photo service-showcase-photo--left"
-                  aria-hidden="true"
-                >
-                  <img
-                    src={service.imageUrl}
-                    alt={`${service.title} primary display`}
-                    loading="lazy"
-                    width="160"
-                    height="200"
-                  />
-                </div>
+                <div className="service-feature-copy">
+                  <div className="service-feature-meta">
+                    <span className="service-feature-num">
+                      {String(index + 1).padStart(2, '0')}
+                    </span>
+                    <span className="service-feature-divider" aria-hidden="true" />
+                    <span className="service-feature-label">Core Service</span>
+                  </div>
 
-                {/* Center Content Block */}
-                <div className="service-showcase-center">
-                  <span className="service-showcase-num">{`0${index + 1}`}</span>
-                  <h3 className="service-showcase-title">{service.title}</h3>
+                  <h3 className="service-feature-title">{service.title}</h3>
 
-                  <div className="service-showcase-details">
-                    <p className="service-showcase-desc">
-                      {isSelected ? service.fullDesc : service.shortDesc}
-                    </p>
+                  <p className="service-feature-desc">{service.shortDesc}</p>
 
-                    {isSelected && service.highlights && (
-                      <div className="service-highlights-row" aria-label="Key features">
-                        {service.highlights.map((highlight) => (
-                          <span key={highlight} className="service-highlight-pill">
-                            <CheckCircle2 size={12} aria-hidden="true" />
-                            <span>{highlight}</span>
-                          </span>
-                        ))}
-                      </div>
-                    )}
+                  {Array.isArray(service.highlights) && service.highlights.length > 0 && (
+                    <ul className="service-feature-highlights" aria-label={`${service.title} highlights`}>
+                      {service.highlights.map((highlight) => (
+                        <li key={highlight} className="service-feature-highlight-item">
+                          <CheckCircle2
+                            size={16}
+                            className="service-feature-check"
+                            aria-hidden="true"
+                          />
+                          <span>{highlight}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  )}
 
-                    <div className="service-action-row">
-                      <Link
-                        to={`/services/${service.slug}`}
-                        className="btn btn-secondary service-view-detail-btn"
-                        onClick={(e) => e.stopPropagation()}
-                      >
-                        Explore Service <ArrowRight size={14} aria-hidden="true" />
-                      </Link>
-                      <Link
-                        to="/contact"
-                        className="btn btn-primary service-enquiry-btn"
-                        onClick={(e) => e.stopPropagation()}
-                      >
-                        Enquiry Now
-                      </Link>
-                    </div>
+                  <div className="service-action-row">
+                    <Link to="/contact" className="btn btn-primary service-enquiry-btn">
+                      <span>Enquiry Now</span>
+                      <ArrowUpRight size={15} aria-hidden="true" />
+                    </Link>
+                    <Link
+                      to={`/services/${service.slug}`}
+                      className="btn service-view-detail-btn"
+                    >
+                      <span>Explore Service</span>
+                      <ArrowRight size={15} aria-hidden="true" />
+                    </Link>
                   </div>
                 </div>
 
-                {/* Right Floating Image Frame */}
-                <div
-                  className="service-showcase-photo service-showcase-photo--right"
-                  aria-hidden="true"
-                >
-                  <img
-                    src={secondaryImage}
-                    alt={`${service.title} secondary showcase`}
-                    loading="lazy"
-                    width="160"
-                    height="200"
-                  />
+                <div className="service-feature-media">
+                  <Link
+                    to={`/services/${service.slug}`}
+                    className="service-media-frame"
+                    aria-label={`Explore ${service.title}`}
+                  >
+                    <img
+                      src={service.imageUrl}
+                      alt={`${service.title} by Jackson Advertising`}
+                      loading="lazy"
+                      width="720"
+                      height="450"
+                    />
+                  </Link>
                 </div>
-              </div>
+              </article>
             );
           })}
         </div>
 
         {preview && (
           <div className="services-footer-cta">
-            <Link to="/contact" className="btn btn-outline">
+            <Link to="/contact" className="btn btn-outline services-footer-link">
               Discuss Your Project With Us
             </Link>
           </div>

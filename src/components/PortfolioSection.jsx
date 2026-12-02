@@ -19,13 +19,16 @@ export default function PortfolioSection({ preview = false }) {
   const [selectedCategory, setSelectedCategory] = useState('All');
 
   const visibleItems = preview
-    ? ourWorkData.slice(0, 7)
+    ? ourWorkData.slice(0, 3)
     : selectedCategory === 'All'
       ? ourWorkData
       : ourWorkData.filter((item) => item.category === selectedCategory);
 
   return (
-    <section className="section-padding work-section" aria-labelledby="portfolio-heading">
+    <section
+      className={`section-padding work-section ${preview ? 'work-section--preview' : ''}`}
+      aria-labelledby="portfolio-heading"
+    >
       <div className="container">
         <div className="work-header-row">
           <div className="work-header-left">

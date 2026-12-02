@@ -145,20 +145,21 @@
   width: 100%;
   margin-top: 0.35rem;
   padding: 0.85rem 1.5rem;
-  background-color: #F56A32;
-  border: 1px solid #F56A32;
-  color: #FFFFFF;
+  background-color: #F4A28C;
+  border: 1px solid #F4A28C;
+  color: #17191D;
   border-radius: var(--radius-pill);
   font-weight: 700;
-  box-shadow: 0 4px 14px rgba(245, 106, 50, 0.35);
+  box-shadow: 0 4px 14px rgba(244, 162, 140, 0.32);
   cursor: pointer;
   transition: all var(--transition-fast);
 }
 
 .enquiry-submit-btn:hover:not(:disabled) {
-  background-color: #E0561F;
-  border-color: #E0561F;
-  box-shadow: 0 6px 18px rgba(245, 106, 50, 0.45);
+  background-color: #E98D76;
+  border-color: #E98D76;
+  color: #17191D;
+  box-shadow: 0 6px 18px rgba(244, 162, 140, 0.4);
 }
 
 .enquiry-modal-success {

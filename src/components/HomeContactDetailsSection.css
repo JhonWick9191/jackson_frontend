@@ -1,6 +1,10 @@
 .contact-details-section {
-  background-color: #17191D; /* Main Background: Deep Charcoal */
-  padding: 0.75rem 0 4.25rem;
+  background-color: #1E1D1A;
+  padding: 2rem 0 2.5rem;
+}
+
+.contact-details-section .container {
+  max-width: 1200px;
 }
 
 .contact-details-hours {

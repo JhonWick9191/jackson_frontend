@@ -1,20 +1,17 @@
 import { Link } from 'react-router-dom';
+import { ArrowUpRight, PhoneCall } from 'lucide-react';
 import SeoHead from '../components/SeoHead';
 import BannerSlider from '../components/BannerSlider';
 import LogoCarousel from '../components/LogoCarousel';
-import PainPointsSection from '../components/PainPointsSection';
-import OurMissionSection from '../components/OurMissionSection';
 import ServicesSection from '../components/ServicesSection';
+import OurMissionSection from '../components/OurMissionSection';
 import PortfolioSection from '../components/PortfolioSection';
 import OurProcessSection from '../components/OurProcessSection';
-import ComparisonSection from '../components/ComparisonSection';
-import GetStartedSection from '../components/GetStartedSection';
 import TestimonialsSection from '../components/TestimonialsSection';
 import FaqSection from '../components/FaqSection';
 import HomeContactSection from '../components/HomeContactSection';
 import HomeContactDetailsSection from '../components/HomeContactDetailsSection';
-import AboutSection from '../components/AboutSection';
-import { HOME_CTA_MEDIA } from '../data/siteContent';
+import { COMPANY_INFO } from '../data/siteContent';
 import './HomePage.css';
 
 export default function HomePage() {
@@ -30,19 +27,13 @@ export default function HomePage() {
 
       <LogoCarousel />
 
-      <PainPointsSection />
+      <ServicesSection preview />
 
       <OurMissionSection />
-
-      <ServicesSection preview />
 
       <PortfolioSection preview />
 
       <OurProcessSection />
-
-      <ComparisonSection />
-
-      <GetStartedSection />
 
       <TestimonialsSection />
 
@@ -52,25 +43,42 @@ export default function HomePage() {
 
       <HomeContactDetailsSection />
 
-      <AboutSection compact />
+      {/* Final Closing CTA Section */}
+      <section className="home-final-cta-section" aria-labelledby="home-final-cta-heading">
+        <div className="container home-final-cta-container">
+          <div className="home-final-cta-card">
+            <div className="home-final-cta-glow" aria-hidden="true" />
+            <div className="home-final-cta-content">
+              <div className="home-final-cta-pill">
+                <span className="home-final-cta-dot" aria-hidden="true" />
+                <span>Ready to Start</span>
+              </div>
 
-      <section
-        className="home-cta-band"
-        aria-label="Book your event production"
-        style={{ backgroundImage: `url(${HOME_CTA_MEDIA.backgroundImage})` }}
-      >
-        <div className="home-cta-overlay" aria-hidden="true" />
-        <div className="container home-cta-inner">
-          <div>
-            <h2>Ready to Elevate Your Next Event?</h2>
-            <p>
-              Speak with our AV architects for custom LED stage plans, sound engineering, and full
-              production quotes.
-            </p>
+              <h2 id="home-final-cta-heading" className="home-final-cta-heading">
+                Discuss Your Advertising, Signage &amp; Display Requirements
+              </h2>
+
+              <p className="home-final-cta-desc">
+                Partner with Jackson Advertising for site surveys, custom 3D fabrication concepts,
+                LED video wall engineering, and turnkey nationwide installation.
+              </p>
+
+              <div className="home-final-cta-actions">
+                <Link to="/contact" className="btn btn-primary home-final-cta-btn">
+                  <span>Enquiry Now</span>
+                  <ArrowUpRight size={17} aria-hidden="true" />
+                </Link>
+
+                <a
+                  href={`tel:${COMPANY_INFO.phoneHref}`}
+                  className="btn home-final-cta-secondary"
+                >
+                  <PhoneCall size={16} aria-hidden="true" />
+                  <span>{COMPANY_INFO.phoneDisplay}</span>
+                </a>
+              </div>
+            </div>
           </div>
-          <Link to="/contact" className="btn btn-accent">
-            Get a Production Quote
-          </Link>
         </div>
       </section>
     </>

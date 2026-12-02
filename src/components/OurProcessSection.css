@@ -1,7 +1,11 @@
 .process-section {
-  background-color: #22252B; /* Secondary Background: Charcoal Grey */
-  border-bottom: 1px solid #3A3D44;
-  padding: 5rem 0;
+  background-color: #EFECE7;
+  border-bottom: 1px solid #2C3038;
+  padding: clamp(4.5rem, 7vw, 6.25rem) 0;
+}
+
+.process-section .container {
+  max-width: 1200px;
 }
 
 .process-header-centered {
@@ -38,7 +42,7 @@
   line-height: 1.08;
   letter-spacing: -0.02em;
   text-transform: uppercase;
-  color: #FFFFFF;
+  color: #17191D;
 }
 
 .process-timeline {
@@ -96,7 +100,7 @@
   height: 16px;
   border-radius: 50%;
   background-color: #F56A32;
-  box-shadow: 0 0 0 4px #22252B;
+  box-shadow: 0 0 0 4px #EFECE7;
 }
 
 .process-circle {
@@ -145,14 +149,14 @@
   font-weight: 800;
   text-transform: uppercase;
   letter-spacing: -0.01em;
-  color: #FFFFFF;
+  color: #17191D;
   margin-bottom: 0.55rem;
 }
 
 .process-text-box p {
   font-size: 0.9rem;
   line-height: 1.55;
-  color: #C4C7CC;
+  color: #3D424D;
 }
 
 @media (max-width: 720px) {

@@ -3,7 +3,7 @@
    ========================================================================== */
 
 .about-page {
-  background-color: #17191D;
+  background-color: #1E1D1A;
   color: #C4C7CC;
   overflow-x: hidden;
 }
@@ -144,7 +144,7 @@
    2. ABOUT OUR COMPANY SECTION
    ========================================================================== */
 .about-overview-section {
-  background-color: #17191D;
+  background-color: #1E1D1A;
   border-top: 1px solid #3A3D44;
   border-bottom: 1px solid #3A3D44;
   padding: 5.5rem 0;
@@ -350,9 +350,17 @@
    3. VISION & MISSION SECTION
    ========================================================================== */
 .about-vm-section {
-  background-color: #22252B;
+  background-color: #EFECE7;
   border-bottom: 1px solid #3A3D44;
   padding: 5.5rem 0;
+}
+
+.about-vm-section .about-section-heading {
+  color: #17191D;
+}
+
+.about-vm-section .about-section-subheading {
+  color: #3D424D;
 }
 
 .about-vm-header {
@@ -483,7 +491,7 @@
    4. INDUSTRIES WE SERVE SECTION
    ========================================================================== */
 .about-industries-section {
-  background-color: #17191D;
+  background-color: #1E1D1A;
   border-top: 1px solid #3A3D44;
   border-bottom: 1px solid #3A3D44;
   padding: 5.5rem 0;
@@ -614,10 +622,18 @@
    5. EXECUTION PROCESS SECTION
    ========================================================================== */
 .about-process-section {
-  background-color: #22252B;
+  background-color: #EFECE7;
   border-top: 1px solid #3A3D44;
   border-bottom: 1px solid #3A3D44;
   padding: 5.5rem 0;
+}
+
+.about-process-section .about-section-heading {
+  color: #17191D;
+}
+
+.about-process-section .about-section-subheading {
+  color: #3D424D;
 }
 
 .about-process-header {
@@ -733,10 +749,10 @@
   font-size: 0.9rem;
   font-weight: 700;
   border-radius: var(--radius-pill);
-  background-color: #F56A32;
-  color: #FFFFFF;
-  border: 1px solid #F56A32;
-  box-shadow: 0 4px 14px rgba(245, 106, 50, 0.35);
+  background-color: #F4A28C;
+  color: #17191D;
+  border: 1px solid #F4A28C;
+  box-shadow: 0 4px 14px rgba(244, 162, 140, 0.32);
   text-decoration: none;
   display: inline-flex;
   align-items: center;
@@ -745,10 +761,11 @@
 }
 
 .about-cta-btn-main:hover {
-  background-color: #E0561F;
-  border-color: #E0561F;
+  background-color: #E98D76;
+  border-color: #E98D76;
+  color: #17191D;
   transform: translateY(-2px);
-  box-shadow: 0 6px 18px rgba(245, 106, 50, 0.45);
+  box-shadow: 0 6px 18px rgba(244, 162, 140, 0.4);
 }
 
 .about-cta-btn-sub {

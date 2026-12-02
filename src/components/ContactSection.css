@@ -1,5 +1,5 @@
 .contact-section {
-  background-color: #17191D;
+  background-color: #1E1D1A;
   padding: 5rem 0;
 }
 
@@ -198,20 +198,21 @@
 .contact-submit-btn {
   align-self: flex-start;
   min-width: 180px;
-  background-color: #F56A32;
-  border: 1px solid #F56A32;
-  color: #FFFFFF;
+  background-color: #F4A28C;
+  border: 1px solid #F4A28C;
+  color: #17191D;
   border-radius: var(--radius-pill);
   font-weight: 700;
-  box-shadow: 0 4px 14px rgba(245, 106, 50, 0.35);
+  box-shadow: 0 4px 14px rgba(244, 162, 140, 0.32);
   transition: all var(--transition-fast);
 }
 
 .contact-submit-btn:hover:not(:disabled) {
-  background-color: #E0561F;
-  border-color: #E0561F;
+  background-color: #E98D76;
+  border-color: #E98D76;
+  color: #17191D;
   transform: translateY(-2px);
-  box-shadow: 0 6px 18px rgba(245, 106, 50, 0.45);
+  box-shadow: 0 6px 18px rgba(244, 162, 140, 0.4);
 }
 
 @media (max-width: 960px) {
