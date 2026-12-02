@@ -7,9 +7,10 @@ import './Navbar.css';
 
 const NAV_LINKS = [
   { label: 'Home', to: '/' },
-  { label: 'Services', to: '/services/signage-solutions', hasDropdown: true },
+   { label: 'About Us', to: '/about' },
+ 
   { label: 'Our Work', to: '/our-work' },
-  { label: 'About Us', to: '/about' },
+   { label: 'Services', to: '/services/signage-solutions', hasDropdown: true },
   { label: 'Contact Us', to: '/contact' }
 ];
 
