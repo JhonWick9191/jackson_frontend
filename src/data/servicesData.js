@@ -20,7 +20,7 @@ export const servicesData = [
     mainImage:
       'https://pub-60262726c6594670a8cb8e295fb9b6a4.r2.dev/posters/WhatsApp%20Image%202026-11-12%20at%202.08.04%20PM%20(1).jpeg',
     heroBackgroundImage:
-      'https://images.unsplash.com/photo-1572945550749-8859f39d6b2d?auto=format&fit=crop&w=1920&q=85',
+      'https://pub-60262726c6594670a8cb8e295fb9b6a4.r2.dev/logo/workjackson/WhatsApp%20Unknown%202026-12-02%20at%2012.39.12%20PM/WhatsApp%20Image%202026-11-12%20at%202.07.57%20PM.jpeg',
     serviceCategories: [
       {
         title: 'Indoor & Outdoor Signage',

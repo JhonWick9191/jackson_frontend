@@ -10,17 +10,29 @@
 }
 
 /* ==========================================================================
-   1. HERO SECTION WITH SERVICE BACKGROUND IMAGE & READABILITY OVERLAY
+   1. MAIN POSTER / HERO SECTION WITH SERVICE BACKGROUND IMAGE & OVERLAY
    ========================================================================== */
 .service-detail-hero-section {
   position: relative;
-  background-size: cover;
-  background-position: center center;
-  background-repeat: no-repeat;
-  padding: 5.5rem 0 6rem;
+  min-height: clamp(440px, 62vh, 600px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: clamp(5rem, 8vw, 7.5rem) 0;
   border-bottom: 1px solid #3A3D44;
   overflow: hidden;
   background-color: #1E1D1A;
+}
+
+.service-detail-hero-bg-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center center;
+  z-index: 0;
+  pointer-events: none;
 }
 
 .service-detail-hero-overlay {
@@ -28,11 +40,10 @@
   inset: 0;
   background: linear-gradient(
     180deg,
-    rgba(17, 19, 23, 0.84) 0%,
-    rgba(23, 25, 29, 0.88) 45%,
-    rgba(23, 25, 29, 0.98) 100%
+    rgba(16, 15, 13, 0.48) 0%,
+    rgba(16, 15, 13, 0.62) 55%,
+    rgba(16, 15, 13, 0.84) 100%
   );
-  backdrop-filter: blur(2px);
   z-index: 1;
   pointer-events: none;
 }
@@ -40,82 +51,55 @@
 .service-detail-hero-container {
   position: relative;
   z-index: 2;
+  width: 100%;
 }
 
-/* Header Row */
-.service-detail-header-row {
-  display: grid;
-  grid-template-columns: 1.15fr 0.95fr;
-  gap: 3.5rem;
-  align-items: flex-start;
-  margin-bottom: 4rem;
-}
-
-.service-detail-pill {
-  display: inline-flex;
+.service-detail-poster-content {
+  display: flex;
+  flex-direction: column;
   align-items: center;
-  gap: 0.45rem;
-  padding: 0.32rem 0.95rem;
-  border-radius: var(--radius-pill);
-  background-color: #272A30;
-  border: 1px solid #3A3D44;
-  font-size: 0.82rem;
-  font-weight: 700;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-  color: #FFFFFF;
-  margin-bottom: 1.25rem;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
-}
-
-.service-detail-pill-dot {
-  width: 7px;
-  height: 7px;
-  border-radius: 50%;
-  background-color: #F56A32;
+  text-align: center;
+  max-width: 880px;
+  margin: 0 auto;
+  gap: 1.75rem;
 }
 
 .service-detail-heading {
   font-family: var(--font-heading);
-  font-size: clamp(2rem, 2.98vw, 2.85rem);
+  font-size: clamp(2.25rem, 4.4vw, 4rem);
   font-weight: 800;
-  line-height: 1.1;
-  letter-spacing: -0.02em;
+  line-height: 1.08;
+  letter-spacing: -0.025em;
   text-transform: uppercase;
   color: #FFFFFF;
   margin: 0;
-  text-shadow: 0 2px 14px rgba(0, 0, 0, 0.7);
-}
-
-.service-detail-lead-desc {
-  font-size: clamp(0.96rem, 1.09vw, 1.05rem);
-  line-height: 1.7;
-  color: #E2E4E8;
-  margin-bottom: 1.75rem;
-  text-shadow: 0 1px 8px rgba(0, 0, 0, 0.65);
+  text-shadow: 0 4px 24px rgba(0, 0, 0, 0.72);
 }
 
 .service-detail-action-bar {
   display: flex;
   align-items: center;
+  justify-content: center;
   gap: 1rem;
   flex-wrap: wrap;
 }
 
 .service-cta-primary-btn {
-  padding: 0.65rem 1.45rem;
-  font-size: 0.88rem;
+  padding: 0.9rem 2rem;
+  font-size: 0.98rem;
   font-weight: 700;
   border-radius: var(--radius-pill);
   display: inline-flex;
   align-items: center;
-  gap: 0.5rem;
+  justify-content: center;
+  gap: 0.55rem;
   background-color: #F4A28C;
   border: 1px solid #F4A28C;
   color: #17191D;
-  box-shadow: 0 4px 14px rgba(244, 162, 140, 0.32);
+  box-shadow: 0 8px 26px rgba(244, 162, 140, 0.36);
   cursor: pointer;
-  transition: all var(--transition-fast);
+  transition: transform var(--transition-fast), background-color var(--transition-fast),
+    border-color var(--transition-fast), box-shadow var(--transition-fast);
   text-decoration: none;
 }
 
@@ -124,167 +108,7 @@
   border-color: #E98D76;
   color: #17191D;
   transform: translateY(-2px);
-  box-shadow: 0 6px 18px rgba(244, 162, 140, 0.4);
-}
-
-.service-cta-whatsapp-btn {
-  padding: 0.65rem 1.45rem;
-  font-size: 0.88rem;
-  font-weight: 700;
-  border-radius: var(--radius-pill);
-  display: inline-flex;
-  align-items: center;
-  gap: 0.5rem;
-  background-color: #25D366;
-  border: 1px solid #25D366;
-  color: #FFFFFF;
-  text-decoration: none;
-  transition: all var(--transition-fast);
-}
-
-.service-cta-whatsapp-btn:hover {
-  background-color: #1EBE5D;
-  border-color: #1EBE5D;
-  color: #FFFFFF;
-  transform: translateY(-2px);
-}
-
-/* ==========================================================================
-   3. 5-CARD FLOWING WAVE ARRANGEMENT (SCREENSHOT MATCH)
-   ========================================================================== */
-.service-detail-wave-stage {
-  position: relative;
-  padding: 3rem 0 2rem;
-  overflow: visible;
-}
-
-.service-detail-ribbon {
-  position: absolute;
-  top: 42%;
-  left: -5%;
-  width: 110%;
-  height: 160px;
-  z-index: 1;
-  pointer-events: none;
-  overflow: visible;
-}
-
-.service-detail-ribbon path {
-  stroke: #F56A32;
-  stroke-opacity: 0.85;
-}
-
-.service-detail-cards-grid {
-  position: relative;
-  z-index: 2;
-  display: grid;
-  grid-template-columns: repeat(5, 1fr);
-  gap: 1.35rem;
-}
-
-/* Dark Angled Cards Matching Reference Screenshot */
-.service-curved-card {
-  background-color: #272A30;
-  border: 1px solid #3A3D44;
-  border-radius: 22px;
-  padding: 1.45rem 1.35rem;
-  box-shadow: 0 16px 38px rgba(0, 0, 0, 0.45);
-  display: flex;
-  flex-direction: column;
-  color: #FFFFFF;
-  transition: transform 320ms cubic-bezier(0.22, 1, 0.36, 1), box-shadow 320ms ease,
-    border-color 320ms ease;
-  cursor: pointer;
-  min-height: 250px;
-}
-
-/* Organic Tilted Offsets */
-.service-curved-card--1 {
-  transform: rotate(-3deg) translateY(0);
-}
-
-.service-curved-card--2 {
-  transform: rotate(2.5deg) translateY(14px);
-}
-
-.service-curved-card--3 {
-  transform: rotate(-2deg) translateY(-8px);
-}
-
-.service-curved-card--4 {
-  transform: rotate(3deg) translateY(16px);
-}
-
-.service-curved-card--5 {
-  transform: rotate(-1.5deg) translateY(-4px);
-}
-
-/* Hover State Straightens and Elevates */
-.service-curved-card:hover {
-  transform: rotate(0deg) translateY(-14px) scale(1.025) !important;
-  z-index: 10;
-  border-color: #F56A32;
-  box-shadow: 0 22px 50px rgba(0, 0, 0, 0.65);
-}
-
-.service-curved-card-top {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  margin-bottom: 0.75rem;
-}
-
-.service-curved-card-emoji {
-  width: 38px;
-  height: 38px;
-  border-radius: 10px;
-  background-color: #22252B;
-  border: 1px solid #3A3D44;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 1.25rem;
-}
-
-.service-curved-card-badge {
-  background-color: #22252B;
-  color: #FFFFFF;
-  border: 1px solid #3A3D44;
-  font-family: var(--font-heading);
-  font-size: 0.74rem;
-  font-weight: 700;
-  padding: 0.26rem 0.7rem;
-  border-radius: var(--radius-pill);
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
-}
-
-.service-curved-card-num {
-  font-family: var(--font-heading);
-  font-size: 2.2rem;
-  font-weight: 800;
-  color: #FFFFFF;
-  margin: 0.35rem 0 0.85rem;
-  line-height: 1;
-}
-
-.service-curved-card-body {
-  margin-top: auto;
-}
-
-.service-curved-card-title {
-  font-family: var(--font-heading);
-  font-size: 1.02rem;
-  font-weight: 700;
-  color: #FFFFFF;
-  margin: 0 0 0.45rem;
-  line-height: 1.25;
-}
-
-.service-curved-card-caption {
-  font-size: 0.83rem;
-  line-height: 1.55;
-  color: #C4C7CC;
-  margin: 0;
+  box-shadow: 0 10px 28px rgba(244, 162, 140, 0.45);
 }
 
 /* ==========================================================================
@@ -575,20 +399,33 @@
   padding: 1rem;
 }
 
-.service-gallery-item:hover .service-gallery-overlay {
+.service-gallery-item:hover .service-gallery-overlay,
+.service-gallery-item:focus-within .service-gallery-overlay {
   opacity: 1;
 }
 
 .service-gallery-overlay-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   background: #F56A32;
   color: #FFFFFF;
   font-family: var(--font-heading);
-  font-size: 0.72rem;
+  font-size: 0.74rem;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.04em;
-  padding: 0.28rem 0.7rem;
+  padding: 0.42rem 0.95rem;
   border-radius: var(--radius-pill);
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 200ms ease, transform 200ms ease;
+}
+
+.service-gallery-overlay-badge:hover {
+  background: #E0561F;
+  color: #FFFFFF;
+  transform: translateY(-1px);
 }
 
 .service-gallery-caption {
@@ -802,37 +639,18 @@
    9. RESPONSIVE LAYOUT BREAKPOINTS
    ========================================================================== */
 
-/* Large Tablets & Small Laptops (max-width: 1200px) */
-@media (max-width: 1200px) {
-  .service-detail-cards-grid {
-    grid-template-columns: repeat(3, 1fr);
-    gap: 1.5rem;
-  }
-
-  .service-curved-card--4,
-  .service-curved-card--5 {
-    grid-column: span 1;
-  }
-
-  .service-detail-ribbon {
-    display: none;
-  }
-
-  .service-curved-card {
-    transform: none !important;
+/* Touch devices & Tablets: keep Visual Portfolio Enquiry Now button visible */
+@media (hover: none), (max-width: 960px) {
+  .service-gallery-overlay {
+    opacity: 1;
   }
 }
 
 /* Tablets (max-width: 960px) */
 @media (max-width: 960px) {
-  .service-detail-header-row {
-    grid-template-columns: 1fr;
-    gap: 2rem;
-  }
-
-  .service-detail-cards-grid {
-    grid-template-columns: repeat(2, 1fr);
-    gap: 1.25rem;
+  .service-detail-hero-section {
+    min-height: clamp(380px, 52vh, 500px);
+    padding: 4.5rem 0;
   }
 
   .service-projects-grid {
@@ -866,21 +684,16 @@
 
 /* Mobile Screens (max-width: 640px) */
 @media (max-width: 640px) {
+  .service-detail-hero-section {
+    min-height: 360px;
+    padding: 4rem 0;
+  }
+
   .service-detail-showcase-section,
   .service-detail-projects-section,
   .service-detail-gallery-section,
   .service-detail-overview-band {
     padding: 3.5rem 0;
-  }
-
-  .service-detail-cards-grid {
-    grid-template-columns: 1fr;
-    gap: 1.25rem;
-  }
-
-  .service-curved-card {
-    padding: 1.25rem;
-    min-height: auto;
   }
 
   .service-projects-grid {
@@ -891,17 +704,6 @@
   .service-gallery-grid {
     grid-template-columns: 1fr;
     gap: 1.25rem;
-  }
-
-  .service-detail-action-bar {
-    flex-direction: column;
-    align-items: stretch;
-  }
-
-  .service-cta-primary-btn,
-  .service-cta-whatsapp-btn {
-    width: 100%;
-    justify-content: center;
   }
 
   .service-cta-btns {

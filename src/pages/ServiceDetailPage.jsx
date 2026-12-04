@@ -1,9 +1,8 @@
-import { useEffect } from 'react';
+import { useEffect, useState } from 'react';
 import { useParams, useLocation, Link, useNavigate } from 'react-router-dom';
-import { ArrowRight, CheckCircle2, MessageSquare, PhoneCall, Layers } from 'lucide-react';
+import { ArrowRight, CheckCircle2, Layers } from 'lucide-react';
 import SeoHead from '../components/SeoHead';
 import { servicesData } from '../data/servicesData';
-import { COMPANY_INFO } from '../data/siteContent';
 import './ServiceDetailPage.css';
 
 export default function ServiceDetailPage() {
@@ -18,6 +17,15 @@ export default function ServiceDetailPage() {
     servicesData.find((s) => s.slug === targetSlug || s.id === targetSlug) ||
     servicesData[0];
 
+  const [heroBgSrc, setHeroBgSrc] = useState(
+    activeService.heroBackgroundImage || activeService.mainImage
+  );
+
+  // Sync hero background image whenever the active service changes
+  useEffect(() => {
+    setHeroBgSrc(activeService.heroBackgroundImage || activeService.mainImage);
+  }, [activeService.slug, activeService.heroBackgroundImage, activeService.mainImage]);
+
   // If visiting without slug or hash, redirect cleanly to the first service
   useEffect(() => {
     if (!slug && !location.hash) {
@@ -30,7 +38,6 @@ export default function ServiceDetailPage() {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   }, [activeService.slug]);
 
-  const cardsList = activeService.cards || [];
   const categoriesList = activeService.serviceCategories || [];
 
   return (
@@ -41,97 +48,42 @@ export default function ServiceDetailPage() {
         canonicalPath={`/services/${activeService.slug}`}
       />
 
-      {/* 1. HERO SECTION WITH SERVICE-SPECIFIC BACKGROUND IMAGE (Breadcrumbs removed) */}
+      {/* 1. MAIN POSTER / HERO SECTION WITH DYNAMIC SERVICE TITLE & BACKGROUND IMAGE */}
       <main
         className="service-detail-hero-section"
         aria-labelledby="service-main-heading"
-        style={{
-          backgroundImage: `url(${activeService.heroBackgroundImage || activeService.mainImage})`
-        }}
       >
+        <img
+          key={activeService.slug}
+          src={heroBgSrc}
+          alt=""
+          aria-hidden="true"
+          className="service-detail-hero-bg-img"
+          onError={() => {
+            if (heroBgSrc !== activeService.mainImage && activeService.mainImage) {
+              setHeroBgSrc(activeService.mainImage);
+            } else if (
+              activeService.galleryImages?.[0]?.url &&
+              heroBgSrc !== activeService.galleryImages[0].url
+            ) {
+              setHeroBgSrc(activeService.galleryImages[0].url);
+            }
+          }}
+        />
         <div className="service-detail-hero-overlay" aria-hidden="true" />
 
         <div className="container service-detail-hero-container">
-          <div className="service-detail-header-row">
-            <div className="service-detail-header-left">
-              <div className="service-detail-pill">
-                <span className="service-detail-pill-dot" aria-hidden="true" />
-                <span>{activeService.tagline || activeService.title}</span>
-              </div>
+          <div className="service-detail-poster-content">
+            <h1 id="service-main-heading" className="service-detail-heading">
+              {activeService.title}
+            </h1>
 
-              <h1 id="service-main-heading" className="service-detail-heading">
-                {activeService.headline || activeService.title}
-              </h1>
-            </div>
-
-            <div className="service-detail-header-right">
-              <p className="service-detail-lead-desc">
-                {activeService.fullDescription || activeService.shortDescription}
-              </p>
-
-              <div className="service-detail-action-bar">
-                <Link to="/contact" className="btn btn-primary service-cta-primary-btn">
-                  Enquiry Now <ArrowRight size={16} aria-hidden="true" />
-                </Link>
-                <a
-                  href={`https://wa.me/${COMPANY_INFO.whatsappNumber}?text=${encodeURIComponent(
-                    `Hello Jackson Advertising, I would like to inquire about ${activeService.title}.`
-                  )}`}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="btn btn-secondary service-cta-whatsapp-btn"
-                >
-                  <MessageSquare size={16} aria-hidden="true" /> WhatsApp
-                </a>
-              </div>
+            <div className="service-detail-action-bar">
+              <Link to="/contact" className="btn btn-primary service-cta-primary-btn">
+                Enquiry Now <ArrowRight size={17} aria-hidden="true" />
+              </Link>
             </div>
           </div>
-
-          {/* 5-Card Flowing Wave Stage */}
-          {cardsList.length > 0 && (
-            <div className="service-detail-wave-stage">
-              <svg
-                className="service-detail-ribbon"
-                viewBox="0 0 1440 260"
-                fill="none"
-                xmlns="http://www.w3.org/2000/svg"
-                aria-hidden="true"
-                preserveAspectRatio="none"
-              >
-                <path
-                  d="M-20,135 C180,50 360,230 540,115 C720,20 900,240 1080,120 C1260,30 1380,190 1460,110"
-                  stroke="#F56A32"
-                  strokeWidth="7"
-                  strokeLinecap="round"
-                  opacity="0.85"
-                />
-              </svg>
-
-              <div className="service-detail-cards-grid" role="list" aria-label="Service highlights">
-                {cardsList.map((card, idx) => (
-                  <article
-                    key={card.number || idx}
-                    className={`service-curved-card service-curved-card--${idx + 1}`}
-                    role="listitem"
-                  >
-                    <div className="service-curved-card-top">
-                      <span className="service-curved-card-emoji" aria-hidden="true">
-                        {card.emoji || '✨'}
-                      </span>
-                      <span className="service-curved-card-badge">{card.badge}</span>
-                    </div>
-
-                    <div className="service-curved-card-num">{card.number}</div>
-
-                    <div className="service-curved-card-body">
-                      <h2 className="service-curved-card-title">{card.title}</h2>
-                      <p className="service-curved-card-caption">{card.caption}</p>
-                    </div>
-                  </article>
-                ))}
-              </div>
-            </div>
-          )}
         </div>
       </main>
 
@@ -301,7 +253,13 @@ export default function ServiceDetailPage() {
                       loading="lazy"
                     />
                     <div className="service-gallery-overlay">
-                      <span className="service-gallery-overlay-badge">View Detail</span>
+                      <Link
+                        to="/contact"
+                        className="service-gallery-overlay-badge"
+                        aria-label={`Enquiry Now about ${imgItem.caption || activeService.title}`}
+                      >
+                        Enquiry Now
+                      </Link>
                     </div>
                   </div>
                   <figcaption className="service-gallery-caption">
@@ -314,35 +272,6 @@ export default function ServiceDetailPage() {
           </div>
         </section>
       )}
-
-      {/* 6. BOTTOM INQUIRY CALL TO ACTION */}
-      <section className="service-detail-cta-band" aria-label="Book your service">
-        <div className="container service-cta-inner">
-          <div className="service-cta-copy">
-            <span className="service-cta-tag">Ready to Elevate Your Brand?</span>
-            <h2 className="service-cta-title">
-              DISCUSS YOUR {activeService.title.toUpperCase()} REQUIREMENTS WITH OUR SPECIALISTS
-            </h2>
-            <p className="service-cta-desc">
-              Schedule a site inspection, request custom 3D architectural renders, or get a
-              transparent itemized estimate from our team of 20+ production experts.
-            </p>
-          </div>
-
-          <div className="service-cta-btns">
-            <Link to="/contact" className="btn btn-primary service-bottom-cta-main">
-              {activeService.ctaText || 'Request a Quote'}{' '}
-              <ArrowRight size={16} aria-hidden="true" />
-            </Link>
-            <a
-              href={`tel:${COMPANY_INFO.phoneHref}`}
-              className="btn btn-secondary service-bottom-cta-call"
-            >
-              <PhoneCall size={16} aria-hidden="true" /> {COMPANY_INFO.phoneDisplay}
-            </a>
-          </div>
-        </div>
-      </section>
     </div>
   );
 }
