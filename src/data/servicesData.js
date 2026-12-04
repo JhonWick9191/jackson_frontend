@@ -18,7 +18,7 @@ export const servicesData = [
     fullDescription:
       'Jackson Advertising delivers end-to-end architectural signage solutions engineered to command commercial attention. Utilizing precision laser cutting, CNC metal fabrication, UV-cured coatings, and weather-sealed LED modules, we fabricate durable indoor brand environments and landmark outdoor displays built to withstand extreme heat, wind-loads, and UV exposure.',
     mainImage:
-      'https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=1200&q=80',
+      'https://pub-60262726c6594670a8cb8e295fb9b6a4.r2.dev/posters/WhatsApp%20Image%202026-11-12%20at%202.08.04%20PM%20(1).jpeg',
     heroBackgroundImage:
       'https://images.unsplash.com/photo-1572945550749-8859f39d6b2d?auto=format&fit=crop&w=1920&q=85',
     serviceCategories: [
@@ -112,50 +112,42 @@ export const servicesData = [
       'From 60-foot rooftop commercial crests and highway unipolar monoliths to multi-tenant shopping mall pylons, explore representative signage implementations fabricated by our in-house production team.',
     projects: [
       {
-        title: 'Apex Commercial Tower Rooftop Signage',
-        category: 'Exterior Facade & 3D Letters',
-        description:
-          '60-foot rooftop illuminated letter installation with custom steel substructure and automatic ambient light sensor controls.',
-        image: 'https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=800&q=80'
+       
+        
+              image: 'https://pub-60262726c6594670a8cb8e295fb9b6a4.r2.dev/logo/workjackson/WhatsApp%20Unknown%202026-12-02%20at%2012.39.12%20PM/WhatsApp%20Image%202026-11-12%20at%202.07.55%20PM.jpeg'
       },
       {
-        title: 'Metropolis Mall 4-Story Entrance Pylon',
-        category: 'Freestanding Pylon & Directory',
-        description:
-          'Reinforced ACP pylon sign with CNC routed acrylic logos and illuminated directory panels for 40+ premier retail brands.',
-        image: 'https://images.unsplash.com/photo-1508739773434-c26b3d09e071?auto=format&fit=crop&w=800&q=80'
+      
+        image: 'https://pub-60262726c6594670a8cb8e295fb9b6a4.r2.dev/logo/workjackson/WhatsApp%20Unknown%202026-12-02%20at%2012.39.12%20PM/WhatsApp%20Image%202026-11-12%20at%202.07.56%20PM%20(1).jpeg'
       },
       {
-        title: 'Horizon Corporate Campus Wayfinding Network',
-        category: 'Campus Navigation & Wayfinding',
-        description:
-          'Comprehensive multi-tier wayfinding system spanning vehicular roadway totems, pedestrian directional monoliths, and ADA compliant door signs.',
-        image: 'https://images.unsplash.com/photo-1517524008697-84bbe3c3fd98?auto=format&fit=crop&w=800&q=80'
+        
+        image: 'https://pub-60262726c6594670a8cb8e295fb9b6a4.r2.dev/logo/workjackson/WhatsApp%20Unknown%202026-12-02%20at%2012.39.12%20PM/WhatsApp%20Image%202026-11-12%20at%202.07.56%20PM.jpeg'
       }
     ],
     galleryImages: [
       {
-        url: 'https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=900&q=80',
+        url: 'https://pub-60262726c6594670a8cb8e295fb9b6a4.r2.dev/logo/workjackson/WhatsApp%20Unknown%202026-12-02%20at%2012.39.12%20PM/WhatsApp%20Image%202026-11-12%20at%202.07.57%20PM%20(2).jpeg',
         caption: 'Illuminated 3D Facade Channel Letters'
       },
       {
-        url: 'https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=900&q=80',
+        url: 'https://pub-60262726c6594670a8cb8e295fb9b6a4.r2.dev/logo/workjackson/WhatsApp%20Unknown%202026-12-02%20at%2012.39.12%20PM/WhatsApp%20Image%202026-11-12%20at%202.07.57%20PM%20(1).jpeg',
         caption: 'Retail Storefront Backlit Signboard'
       },
       {
-        url: 'https://images.unsplash.com/photo-1517524008697-84bbe3c3fd98?auto=format&fit=crop&w=900&q=80',
+        url: 'https://pub-60262726c6594670a8cb8e295fb9b6a4.r2.dev/logo/workjackson/WhatsApp%20Unknown%202026-12-02%20at%2012.39.12%20PM/WhatsApp%20Image%202026-11-12%20at%202.07.57%20PM.jpeg',
         caption: 'Corporate Lobby Acrylic Emblem'
       },
       {
-        url: 'https://images.unsplash.com/photo-1508739773434-c26b3d09e071?auto=format&fit=crop&w=900&q=80',
+        url: 'https://pub-60262726c6594670a8cb8e295fb9b6a4.r2.dev/logo/workjackson/WhatsApp%20Unknown%202026-12-02%20at%2012.39.12%20PM/WhatsApp%20Image%202026-11-12%20at%202.07.58%20PM%20(1).jpeg',
         caption: 'Outdoor Freestanding Entrance Pylon'
       },
       {
-        url: 'https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=900&q=80',
+        url: 'https://pub-60262726c6594670a8cb8e295fb9b6a4.r2.dev/logo/workjackson/WhatsApp%20Unknown%202026-12-02%20at%2012.39.12%20PM/WhatsApp%20Image%202026-11-12%20at%202.07.58%20PM%20(2).jpeg',
         caption: 'Bespoke Architectural Neon Installation'
       },
       {
-        url: 'https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=900&q=80',
+        url: 'https://pub-60262726c6594670a8cb8e295fb9b6a4.r2.dev/logo/workjackson/WhatsApp%20Unknown%202026-12-02%20at%2012.39.12%20PM/WhatsApp%20Image%202026-11-12%20at%202.07.58%20PM%20(3).jpeg',
         caption: 'Certified High-Rise Structural Rigging'
       }
     ],
@@ -173,7 +165,7 @@ export const servicesData = [
     fullDescription:
       'Jackson Advertising provides turnkey LED display solutions engineered for auditoriums, retail flagships, corporate boardrooms, sports arenas, and outdoor advertising networks. We supply and integrate ultra-fine-pitch indoor screens, rugged IP65-rated outdoor video walls, and curved rental displays powered by industry-leading NovaStar 4K video processors for crystal-clear clarity, true HDR contrast, and seamless visual performance.',
     mainImage:
-      'https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=1200&q=80',
+      'https://www.eagerled.com/wp-content/uploads/2023/11/led-advertising-screen-4.jpg',
     heroBackgroundImage:
       'https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=1920&q=85',
     serviceCategories: [
@@ -316,7 +308,7 @@ export const servicesData = [
     fullDescription:
       'Jackson Advertising designs and fabricates custom interactive digital kiosks that elevate public and commercial environments. Across shopping malls, healthcare centers, airports, and corporate complexes, our kiosks integrate responsive 10-point capacitive touchscreens, industrial mini-PCs, thermal cooling, and robust powder-coated steel enclosures engineered for continuous 24/7 public operation.',
     mainImage:
-      'https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=80',
+      'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQH3kDfUTnuN87_bsPqrTmlbMEla0925j_lCV_8F2EWvIKkTlyeAuPPHHG6&s=10',
     heroBackgroundImage:
       'https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1920&q=85',
     serviceCategories: [
@@ -602,7 +594,7 @@ export const servicesData = [
     fullDescription:
       'Jackson Advertising translates digital brand identities into tactile physical environments. Across corporate headquarters, retail flagships, and mobile logistics fleets, we execute architectural interior branding: laser-cut 3D reception emblems, floor-to-ceiling vinyl wall murals, frosted glass manifestations, and certified 3M commercial vehicle wraps engineered to maintain vibrant color accuracy.',
     mainImage:
-      'https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1200&q=80',
+      'https://www.connectbasecommunications.com/wp-content/uploads/2026/05/exhibition-stall-design-5.png',
     heroBackgroundImage:
       'https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=1920&q=85',
     serviceCategories: [
@@ -745,7 +737,7 @@ export const servicesData = [
     fullDescription:
       'Jackson Advertising creates premium corporate gifts and branded merchandise collections that leave lasting impressions on VIP clients, partners, and employees. From customized executive onboarding gift boxes to conference attendee packs and sustainable eco-friendly merchandise, we manage global sourcing, precision branding (laser engraving, UV debossing, embroidery), and bespoke presentation packaging.',
     mainImage:
-      'https://images.unsplash.com/photo-1513151233558-d860c5398176?auto=format&fit=crop&w=1200&q=80',
+      'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPKx_ZEFDGyiCRV4J7BS6hmAVmotyLZoBjxESQN0DA6w&s',
     heroBackgroundImage:
       'https://images.unsplash.com/photo-1513151233558-d860c5398176?auto=format&fit=crop&w=1920&q=85',
     serviceCategories: [
