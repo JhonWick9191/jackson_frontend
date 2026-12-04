@@ -247,53 +247,46 @@ export const servicesData = [
       'From executive boardroom fine-pitch displays to multi-panel festival stage backdrops and outdoor commercial billboards, explore our turnkey LED installations.',
     projects: [
       {
-        title: 'Global Fintech Summit 24x6m Curved Stage LED',
-        category: 'Conferences & Event Production',
-        description:
-          'Ultra-wide P2.5 curved video wall with dual NovaStar 4K processors, live multi-feed switching, and synchronized stage lighting.',
-        image: 'https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=800&q=80'
+       
+      
+        image: 'https://pub-60262726c6594670a8cb8e295fb9b6a4.r2.dev/posters/LED/WhatsApp%20Image%202026-12-04%20at%209.39.41%20PM%20(1).jpeg'
       },
       {
-        title: 'Corporate Headquarters Executive Boardroom Wall',
-        category: 'Corporate AV Installation',
-        description:
-          'Seamless P1.5 fine-pitch LED display with motorized front-access mounting, wireless video conferencing, and acoustic paneling integration.',
-        image: 'https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=800&q=80'
+        
+    
+        image: 'https://pub-60262726c6594670a8cb8e295fb9b6a4.r2.dev/posters/LED/WhatsApp%20Image%202026-12-04%20at%209.39.41%20PM.jpeg'
       },
       {
-        title: 'City Center Mall Outdoor Commercial Billboard',
-        category: 'Outdoor Commercial Advertising',
-        description:
-          'Weatherproof IP65 outdoor P3.9 display with automatic brightness dimming, remote content management, and structural steel reinforcement.',
-        image: 'https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=800&q=80'
+     
+        image: 'https://pub-60262726c6594670a8cb8e295fb9b6a4.r2.dev/posters/LED/WhatsApp%20Image%202026-12-04%20at%209.52.24%20PM.jpeg'
       }
     ],
-    galleryImages: [
-      {
-        url: 'https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=900&q=80',
-        caption: 'Concert & Arena Curved LED Video Wall'
-      },
-      {
-        url: 'https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=900&q=80',
-        caption: 'Executive Boardroom Fine-Pitch LED Display'
-      },
-      {
-        url: 'https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=900&q=80',
-        caption: 'Outdoor High-Brightness Event LED Screen'
-      },
-      {
-        url: 'https://images.unsplash.com/photo-1470225620780-dba8ba36b745?auto=format&fit=crop&w=900&q=80',
-        caption: 'Synchronized Stage Lighting & Video Rig'
-      },
-      {
-        url: 'https://images.unsplash.com/photo-1501386761578-eac5c94b800a?auto=format&fit=crop&w=900&q=80',
-        caption: 'Festival Mainstage Production Display'
-      },
-      {
-        url: 'https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=900&q=80',
-        caption: 'Broadcast Studio Modular LED Backdrop'
-      }
-    ],
+    // galleryImages: [
+    //   {
+    //     url: 'https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=900&q=80',
+    //     caption: 'Concert & Arena Curved LED Video Wall'
+    //   },
+    //   {
+    //     url: 'https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=900&q=80',
+    //     caption: 'Executive Boardroom Fine-Pitch LED Display'
+    //   },
+    //   {
+    //     url: 'https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=900&q=80',
+    //     caption: 'Outdoor High-Brightness Event LED Screen'
+    //   },
+    //   {
+    //     url: 'https://images.unsplash.com/photo-1470225620780-dba8ba36b745?auto=format&fit=crop&w=900&q=80',
+    //     caption: 'Synchronized Stage Lighting & Video Rig'
+    //   },
+    //   {
+    //     url: 'https://images.unsplash.com/photo-1501386761578-eac5c94b800a?auto=format&fit=crop&w=900&q=80',
+    //     caption: 'Festival Mainstage Production Display'
+    //   },
+    //   {
+    //     url: 'https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=900&q=80',
+    //     caption: 'Broadcast Studio Modular LED Backdrop'
+    //   }
+    // ],
     ctaText: 'Inquire About LED Video Wall Supply & Installation'
   },
 
@@ -390,53 +383,45 @@ export const servicesData = [
       'Explore representative kiosk deployments engineered by Jackson Advertising—from automated airport check-in terminals to interactive mall directories.',
     projects: [
       {
-        title: 'Metropolis Mall 55" Dual-Sided Wayfinding Totems',
-        category: 'Interactive Wayfinding',
-        description:
-          '12 dual-sided 4K capacitive touch kiosks with integrated 3D pathfinding software and ADA-compliant accessibility modes.',
-        image: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80'
+       
+  
+        image: 'https://www.mykioskey.com/wp-content/uploads/2025/04/4.29-food-kiosk-13.jpg'
       },
       {
-        title: 'International Hospital Self-Service Check-In Pods',
-        category: 'Healthcare Self-Service',
-        description:
-          'Custom anti-microbial powder-coated kiosks with integrated passport readers, thermal label printers, and sanitary wipes dispensaries.',
-        image: 'https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=800&q=80'
+        
+        image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQL7TCwmnOKzrj0xdKpHZ_0zra5kQ7gwCy1CHfEiY06LVyFhhnsK0MU1Wk&s=10'
       },
       {
-        title: 'Corporate Campus Digital Directory & Room Booking',
-        category: 'Corporate Smart Office',
-        description:
-          'Ultra-slim wall-mounted interactive displays synchronized with Microsoft Outlook and Google Calendar for real-time meeting room occupancy.',
-        image: 'https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=800&q=80'
+        
+        image: 'https://www.defos.in/uploaded-files/category/images/thumbs/food-kiosk-thumbs-500x500-v1778742515.webp'
       }
     ],
-    galleryImages: [
-      {
-        url: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=900&q=80',
-        caption: 'Interactive Commercial Touchscreen Kiosk'
-      },
-      {
-        url: 'https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=900&q=80',
-        caption: 'Self-Service Automated Airport Terminal'
-      },
-      {
-        url: 'https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=900&q=80',
-        caption: 'Corporate Lobby Digital Directory Display'
-      },
-      {
-        url: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=900&q=80',
-        caption: 'Interactive Retail Product Selector'
-      },
-      {
-        url: 'https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=900&q=80',
-        caption: 'Commercial Wayfinding Navigation Software'
-      },
-      {
-        url: 'https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=900&q=80',
-        caption: 'Custom Sheet Metal CNC Fabrication'
-      }
-    ],
+    // galleryImages: [
+    //   {
+    //     url: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=900&q=80',
+    //     caption: 'Interactive Commercial Touchscreen Kiosk'
+    //   },
+    //   {
+    //     url: 'https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=900&q=80',
+    //     caption: 'Self-Service Automated Airport Terminal'
+    //   },
+    //   {
+    //     url: 'https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=900&q=80',
+    //     caption: 'Corporate Lobby Digital Directory Display'
+    //   },
+    //   {
+    //     url: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=900&q=80',
+    //     caption: 'Interactive Retail Product Selector'
+    //   },
+    //   {
+    //     url: 'https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=900&q=80',
+    //     caption: 'Commercial Wayfinding Navigation Software'
+    //   },
+    //   {
+    //     url: 'https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=900&q=80',
+    //     caption: 'Custom Sheet Metal CNC Fabrication'
+    //   }
+    // ],
     ctaText: 'Request a Custom Kiosk Prototype & Estimate'
   },
 
@@ -533,53 +518,44 @@ export const servicesData = [
       'View examples of bespoke exhibition pavilions, modular expo booths, and award-winning trade fair stands constructed by Jackson Advertising.',
     projects: [
       {
-        title: 'World Energy Congress 180 sqm Custom Pavilion',
-        category: 'Custom 3D Exhibition Stand',
-        description:
-          'Double-height timber pavilion with curved overhead canopy, 4K LED video wall, two private VIP boardrooms, and live demonstration bar.',
-        image: 'https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=800&q=80'
+ 
+        image: 'https://mir-s3-cdn-cf.behance.net/projects/404/08ca7b252632191.Y3JvcCwxMjMxLDk2MywyNCww.jpeg'
       },
       {
-        title: 'Arabian Travel Market Interactive Tourism Stand',
-        category: 'Island Expo Booth',
-        description:
-          'Four-side open island stand featuring 8 interactive touchscreen kiosks, backlit tension fabric walls, and custom reception counter.',
-        image: 'https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=800&q=80'
+     
+        image: 'https://www.stalldesigns.com/assets/images/gallery-image/globaltech.webp'
       },
       {
-        title: 'Healthcare Expo Modular Octanorm Booth',
-        category: 'Modular System Installation',
-        description:
-          'Scalable 36 sqm modular booth with integrated display vitrines, seamless fabric graphics, and high-efficiency LED spotlights.',
-        image: 'https://images.unsplash.com/photo-1505373877841-8d25f7d46678?auto=format&fit=crop&w=800&q=80'
+      
+        image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiFmeQ6evaFrxdaGxyAk96rIsxQ7Vaqeka4iR9w7qauBiaCS9Mnet0IA&s=10'
       }
     ],
-    galleryImages: [
-      {
-        url: 'https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=900&q=80',
-        caption: 'Custom Built Trade Show Exhibition Pavilion'
-      },
-      {
-        url: 'https://images.unsplash.com/photo-1505373877841-8d25f7d46678?auto=format&fit=crop&w=900&q=80',
-        caption: 'Corporate Conference Stage & Presentation Hall'
-      },
-      {
-        url: 'https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=900&q=80',
-        caption: 'Exhibition Stand Product Showcase Lighting'
-      },
-      {
-        url: 'https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=900&q=80',
-        caption: 'Overhead Truss & Lighting Rigging'
-      },
-      {
-        url: 'https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=900&q=80',
-        caption: 'Trade Expo Client Meeting Lounge'
-      },
-      {
-        url: 'https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=900&q=80',
-        caption: 'Bespoke Wooden Display Counter & Podium'
-      }
-    ],
+    // galleryImages: [
+    //   {
+    //     url: 'https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=900&q=80',
+    //     caption: 'Custom Built Trade Show Exhibition Pavilion'
+    //   },
+    //   {
+    //     url: 'https://images.unsplash.com/photo-1505373877841-8d25f7d46678?auto=format&fit=crop&w=900&q=80',
+    //     caption: 'Corporate Conference Stage & Presentation Hall'
+    //   },
+    //   {
+    //     url: 'https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=900&q=80',
+    //     caption: 'Exhibition Stand Product Showcase Lighting'
+    //   },
+    //   {
+    //     url: 'https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=900&q=80',
+    //     caption: 'Overhead Truss & Lighting Rigging'
+    //   },
+    //   {
+    //     url: 'https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=900&q=80',
+    //     caption: 'Trade Expo Client Meeting Lounge'
+    //   },
+    //   {
+    //     url: 'https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=900&q=80',
+    //     caption: 'Bespoke Wooden Display Counter & Podium'
+    //   }
+    // ],
     ctaText: 'Book Your Exhibition Stand 3D Concept Design'
   },
 
@@ -676,53 +652,44 @@ export const servicesData = [
       'Explore representative interior workspace transformations, corporate reception backdrops, and commercial fleet vehicle wraps delivered by Jackson Advertising.',
     projects: [
       {
-        title: 'Vanguard Headquarters Lobby & Wall Graphics',
-        category: 'Corporate Office Branding',
-        description:
-          'Overhead brushed titanium 3D logo with rear halo LED illumination, accompanied by 3 floors of custom printed acoustic felt murals.',
+   
         image: 'https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=800&q=80'
       },
       {
-        title: 'Logistics Fleet 50-Van Cast Vinyl Branding',
-        category: 'Commercial Vehicle Fleet Wrap',
-        description:
-          'Standardized cast vinyl wrap rollout across 50 delivery vans with anti-graffiti overlaminates and 5-year outdoor warranty.',
+     
         image: 'https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=800&q=80'
       },
       {
-        title: 'Retail Flagship Frosted Glass & Storefront Manifestation',
-        category: 'Retail Storefront Branding',
-        description:
-          'Precision plotter-cut decorative frosted vinyl window films, dimensional cash-wrap signage, and illuminated promotional displays.',
+   
         image: 'https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=800&q=80'
       }
     ],
-    galleryImages: [
-      {
-        url: 'https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=900&q=80',
-        caption: 'Corporate Headquarters Lobby 3D Emblem'
-      },
-      {
-        url: 'https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=900&q=80',
-        caption: 'Architectural Office Wall Mural & Graphics'
-      },
-      {
-        url: 'https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=900&q=80',
-        caption: 'Frosted Glass Privacy Film Manifestation'
-      },
-      {
-        url: 'https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=900&q=80',
-        caption: 'Commercial Delivery Van Fleet Branding'
-      },
-      {
-        url: 'https://images.unsplash.com/photo-1517524008697-84bbe3c3fd98?auto=format&fit=crop&w=900&q=80',
-        caption: 'Precision CNC Acrylic Logo Fabrication'
-      },
-      {
-        url: 'https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=900&q=80',
-        caption: 'Creative Agency Environmental Graphics'
-      }
-    ],
+    // galleryImages: [
+    //   {
+    //     url: 'https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=900&q=80',
+    //     caption: 'Corporate Headquarters Lobby 3D Emblem'
+    //   },
+    //   {
+    //     url: 'https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=900&q=80',
+    //     caption: 'Architectural Office Wall Mural & Graphics'
+    //   },
+    //   {
+    //     url: 'https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=900&q=80',
+    //     caption: 'Frosted Glass Privacy Film Manifestation'
+    //   },
+    //   {
+    //     url: 'https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=900&q=80',
+    //     caption: 'Commercial Delivery Van Fleet Branding'
+    //   },
+    //   {
+    //     url: 'https://images.unsplash.com/photo-1517524008697-84bbe3c3fd98?auto=format&fit=crop&w=900&q=80',
+    //     caption: 'Precision CNC Acrylic Logo Fabrication'
+    //   },
+    //   {
+    //     url: 'https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=900&q=80',
+    //     caption: 'Creative Agency Environmental Graphics'
+    //   }
+    // ],
     ctaText: 'Discuss Your Corporate Branding Requirements'
   },
 
@@ -819,53 +786,44 @@ export const servicesData = [
       'View examples of custom-curated VIP gift hampers, corporate conference giveaways, and branded executive merchandise produced by our production team.',
     projects: [
       {
-        title: 'Leadership Summit VIP Executive Gift Box',
-        category: 'Custom Corporate Gift Hamper',
-        description:
-          'Matte black magnetic box containing laser-engraved 10,000mAh wireless power bank, thermal flask, leather journal, and custom lapel pin.',
+ 
         image: 'https://images.unsplash.com/photo-1513151233558-d860c5398176?auto=format&fit=crop&w=800&q=80'
       },
       {
-        title: 'Tech Enterprise 500-Employee Welcome Hamper',
-        category: 'New Hire Onboarding Kit',
-        description:
-          'Branded onboarding pack including organic cotton hoodie, vacuum tumbler, laptop sleeve, and personalized welcome card.',
+    
         image: 'https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=800&q=80'
       },
       {
-        title: 'Annual Partner Gala Commemorative Awards & Gift Set',
-        category: 'Commemorative Awards & Gifts',
-        description:
-          'Optical crystal awards with 3D internal laser etching, accompanied by premium metallic pen sets in velvet-lined presentation cases.',
+   
         image: 'https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=80'
       }
     ],
-    galleryImages: [
-      {
-        url: 'https://images.unsplash.com/photo-1513151233558-d860c5398176?auto=format&fit=crop&w=900&q=80',
-        caption: 'Custom Executive Gift Hamper & Rigid Box'
-      },
-      {
-        url: 'https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=900&q=80',
-        caption: 'Luxury Corporate Presentation Gift Packaging'
-      },
-      {
-        url: 'https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=80',
-        caption: 'Laser-Engraved Premium Tech Accessories'
-      },
-      {
-        url: 'https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=900&q=80',
-        caption: 'Double-Wall Stainless Steel Drinkware'
-      },
-      {
-        url: 'https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=900&q=80',
-        caption: 'Custom Embroidered Corporate Apparel'
-      },
-      {
-        url: 'https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=900&q=80',
-        caption: 'Debossed Leather Executive Organizers'
-      }
-    ],
+    // galleryImages: [
+    //   {
+    //     url: 'https://images.unsplash.com/photo-1513151233558-d860c5398176?auto=format&fit=crop&w=900&q=80',
+    //     caption: 'Custom Executive Gift Hamper & Rigid Box'
+    //   },
+    //   {
+    //     url: 'https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=900&q=80',
+    //     caption: 'Luxury Corporate Presentation Gift Packaging'
+    //   },
+    //   {
+    //     url: 'https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=80',
+    //     caption: 'Laser-Engraved Premium Tech Accessories'
+    //   },
+    //   {
+    //     url: 'https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=900&q=80',
+    //     caption: 'Double-Wall Stainless Steel Drinkware'
+    //   },
+    //   {
+    //     url: 'https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=900&q=80',
+    //     caption: 'Custom Embroidered Corporate Apparel'
+    //   },
+    //   {
+    //     url: 'https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=900&q=80',
+    //     caption: 'Debossed Leather Executive Organizers'
+    //   }
+    // ],
     ctaText: 'Request a Corporate Gift Catalog & Sample Kit'
   }
 ];
