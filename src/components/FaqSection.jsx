@@ -27,19 +27,7 @@ export default function FaqSection() {
               QUESTIONS
             </h2>
 
-            <div className="faq-consult-card">
-              <div className="faq-consult-image-frame">
-                <img
-                  src={FAQ_MEDIA.image}
-                  alt={FAQ_MEDIA.alt}
-                  loading="lazy"
-                  width="360"
-                  height="210"
-                />
-                <div className="faq-consult-overlay">
-                  <span className="faq-consult-badge">{FAQ_MEDIA.badge}</span>
-                </div>
-              </div>
+            {/* <div className="faq-consult-card">
               <div className="faq-consult-body">
                 <h3 className="faq-consult-title">{FAQ_MEDIA.title}</h3>
                 <p className="faq-consult-text">{FAQ_MEDIA.description}</p>
@@ -48,7 +36,7 @@ export default function FaqSection() {
                   <span>Talk to Our Production Team</span>
                 </Link>
               </div>
-            </div>
+            </div> */}
           </div>
 
           <div className="faq-list">

@@ -224,7 +224,7 @@ export default function BannerEnquiryModal({ isOpen, banner, triggerSource, onCl
                   type="tel"
                   value={formData.phone}
                   onChange={handleChange}
-                  placeholder="+91 98200 45120"
+                  placeholder="+971 52 816 1736"
                   autoComplete="tel"
                   disabled={submitting}
                   required

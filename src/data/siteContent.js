@@ -2,10 +2,10 @@ export const COMPANY_INFO = {
   name: 'Jackson Advertising',
   tagline: 'Turnkey Advertising, Signage & Display Excellence',
   logoUrl: 'https://pub-60262726c6594670a8cb8e295fb9b6a4.r2.dev/logo/jacson.png',
-  phoneDisplay: '+91 98200 45120',
-  phoneHref: '+919820045120',
-  whatsappNumber: '919820045120',
-  email: 'hello@jacksonadvertising.com',
+  phoneDisplay: '+971 52 816 1736',
+  phoneHref: '+971528161736',
+  whatsappNumber: '971528161736',
+  email: 'info@jacsonadv.com',
   location: 'Suite 402, Trade Center AV Hub, Andheri West, Mumbai 400053',
   hours: 'Mon – Sat: 9:00 AM – 8:00 PM IST (24/7 Project & Site Support)'
 };

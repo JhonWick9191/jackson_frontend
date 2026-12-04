@@ -108,21 +108,6 @@ export default function HomeContactSection() {
             </div>
 
             <div className="home-contact-showcase">
-              <div className="home-contact-image-frame">
-                <img
-                  src={HOME_CONTACT_MEDIA.image}
-                  alt={HOME_CONTACT_MEDIA.alt}
-                  loading="lazy"
-                  width="480"
-                  height="260"
-                />
-                <div className="home-contact-image-overlay">
-                  <span className="home-contact-image-badge">
-                    <span className="home-contact-image-badge-dot" aria-hidden="true" />
-                    <span>{HOME_CONTACT_MEDIA.badge}</span>
-                  </span>
-                </div>
-              </div>
               <div className="home-contact-showcase-caption">
                 <strong>{HOME_CONTACT_MEDIA.title}</strong>
                 <p>{HOME_CONTACT_MEDIA.description}</p>

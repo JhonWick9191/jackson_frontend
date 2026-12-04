@@ -3,6 +3,7 @@ import { AuthProvider } from './context/AuthContext';
 import ScrollToTop from './components/ScrollToTop';
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
+import FloatingWhatsApp from './components/FloatingWhatsApp';
 import HomePage from './pages/HomePage';
 import ServiceDetailPage from './pages/ServiceDetailPage';
 import OurWorkPage from './pages/OurWorkPage';
@@ -32,6 +33,7 @@ export default function App() {
             </Routes>
           </main>
           <Footer />
+          <FloatingWhatsApp />
         </div>
       </BrowserRouter>
     </AuthProvider>

@@ -121,7 +121,13 @@ export default function ContactSection() {
               </span>
               <div>
                 <strong>Business Location</strong>
-                <span>{COMPANY_INFO.location}</span>
+                <span>
+                  Flat No: 4, Floor No: G,
+                  <br />
+                  Ajman Industrial 1,
+                  <br />
+                  Ajman, United Arab Emirates.
+                </span>
               </div>
             </li>
 
@@ -179,7 +185,6 @@ export default function ContactSection() {
                 type="text"
                 value={formData.fullName}
                 onChange={handleChange}
-                placeholder="Jordan Blake"
                 disabled={submitting}
               />
               {errors.fullName && <span className="contact-field-error">{errors.fullName}</span>}
@@ -194,7 +199,6 @@ export default function ContactSection() {
                   type="email"
                   value={formData.email}
                   onChange={handleChange}
-                  placeholder="jordan@organization.com"
                   disabled={submitting}
                 />
                 {errors.email && <span className="contact-field-error">{errors.email}</span>}
@@ -208,7 +212,6 @@ export default function ContactSection() {
                   type="tel"
                   value={formData.phone}
                   onChange={handleChange}
-                  placeholder="+91 98200 45120"
                   disabled={submitting}
                 />
                 {errors.phone && <span className="contact-field-error">{errors.phone}</span>}
@@ -255,7 +258,6 @@ export default function ContactSection() {
                 rows={4}
                 value={formData.message}
                 onChange={handleChange}
-                placeholder="Share venue city, stage size, LED/AV requirements, or event format..."
                 disabled={submitting}
               />
               {errors.message && <span className="contact-field-error">{errors.message}</span>}
